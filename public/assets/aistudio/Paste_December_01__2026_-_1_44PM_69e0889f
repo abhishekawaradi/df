@@ -1,0 +1,3467 @@
+Multimodal Digital Media Forensics and Scam Intelligence Platform Using Explainable AI and Content Provenance
+Final Year Project
+ Advanced AI/ML
+ Professional-Level System
+
+
+This is a strong final-year engineering project with the potential to become a real-world cybersecurity product.
+
+The main objective is to develop an intelligent platform that can detect fake images, deepfake videos, manipulated audio, AI-generated content, fraudulent documents, online scams, and digital misinformation using AI, digital forensics, and content provenance.
+
+It should not simply say whether something is fake or real. It should explain:
+- What is suspicious?
+- Why is it suspicious?
+- Which parts of the media have been manipulated?
+- Which AI models detected the manipulation?
+- Where did the content originate?
+- Can its authenticity be verified?
+- What evidence supports the final result?
+Below is the complete feature roadmap I recommend.
+1. Main platform modules
+Platform overview
+Image Forensics
+
+Fake images, AI images, manipulation detection
+Video Forensics
+
+Deepfake, frame analysis, tampering
+Audio Forensics
+
+Voice cloning, synthetic speech, editing
+Document Forensics
+
+Fake certificates, PDFs, IDs and documents
+Scam Intelligence
+
+Fraudulent links, messages, profiles and scams
+Explainable AI
+
+Explain predictions and highlight evidence
+Content Provenance
+
+Source, history, metadata and authenticity
+Threat Intelligence
+
+Scam patterns, risk analytics and trends
+2. Complete feature list
+Module 1: User authentication and management
+- User registration and login.
+- Email verification.
+- Forgot password and reset password.
+- Google authentication.
+- Two-factor authentication (2FA).
+- Role-based access control.
+- User profile management.
+- User activity history.
+- Login session management.
+- Device and login history.
+- Account security settings.
+- Admin, investigator and normal-user roles.
+- User access permissions.
+- API key management for authorized integrations.
+Module 2: Multimodal media upload and analysis
+15
+- Upload images.
+- Upload videos.
+- Upload audio recordings.
+- Upload PDF files.
+- Upload scanned documents.
+- Upload screenshots.
+- Upload ZIP archives containing evidence.
+- Drag-and-drop uploads.
+- Multiple-file uploads.
+- Batch media analysis.
+- File format validation.
+- File size validation.
+- Automatic media-type detection.
+- File hashing (SHA-256).
+- Duplicate file detection.
+- Automatic file categorization.
+- Secure evidence storage.
+- Upload progress tracking.
+- Analysis queue and status.
+- Analysis history.
+- File preview before analysis.
+Supported formats:
+Media	Formats
+Images	JPG, JPEG, PNG, WEBP, TIFF
+Videos	MP4, MOV, AVI, MKV
+Audio	WAV, MP3, M4A, FLAC
+Documents	PDF, DOCX, PNG scans
+Module 3: AI image forensics
+theweek.com
+Features:
+1. AI-generated image detection.
+2. Deepfake image detection.
+3. Face manipulation detection.
+4. Face swapping detection.
+5. Face morphing detection.
+6. Image splicing detection.
+7. Copy-move forgery detection.
+8. Image tampering detection.
+9. Image cloning detection.
+10. Object insertion detection.
+11. Object removal detection.
+12. Background manipulation detection.
+13. Image retouching detection.
+14. Image compression analysis.
+15. Noise inconsistency detection.
+16. Lighting inconsistency detection.
+17. Shadow inconsistency detection.
+18. Pixel-level anomaly detection.
+19. Image metadata analysis.
+20. EXIF information extraction.
+21. Camera information analysis.
+22. Image editing software identification where metadata permits.
+23. Reverse-image-search integration.
+24. Perceptual hash comparison.
+25. Original versus suspicious image comparison.
+26. Manipulated-region localization.
+27. Image authenticity confidence score.
+Professional feature: Display a heatmap showing the exact regions that the AI model considers suspicious.
+Module 4: AI video forensics
+12
+Features:
+- AI-generated video detection.
+- Deepfake video detection.
+- Face-swapping detection.
+- Facial reenactment detection.
+- Lip-sync manipulation detection.
+- Frame-by-frame analysis.
+- Keyframe extraction.
+- Face tracking.
+- Facial landmark analysis.
+- Eye-blinking pattern analysis.
+- Facial expression inconsistency detection.
+- Head movement inconsistency detection.
+- Audio-video synchronization analysis.
+- Frame duplication detection.
+- Frame deletion detection.
+- Frame insertion detection.
+- Video splicing detection.
+- Video metadata extraction.
+- Video compression analysis.
+- Temporal inconsistency detection.
+- Video scene transition analysis.
+- Suspicious-frame identification.
+- Timestamp-based evidence reporting.
+- Original and suspicious frame comparison.
+- Video authenticity confidence score.
+Professional feature: Provide a timeline where suspicious frames are marked in red, allowing investigators to click and inspect them.
+Module 5: AI audio forensics
+g2.com
+Features:
+- AI-generated voice detection.
+- Voice cloning detection.
+- Synthetic speech detection.
+- Deepfake audio detection.
+- Speaker identification with consent and appropriate safeguards.
+- Speaker diarization.
+- Voice activity detection.
+- Speech-to-text conversion.
+- Audio manipulation detection.
+- Audio splicing detection.
+- Background noise analysis.
+- Voice frequency analysis.
+- Spectrogram analysis.
+- Audio waveform visualization.
+- Pitch consistency analysis.
+- Speech rhythm analysis.
+- Voice authenticity scoring.
+- Audio metadata extraction.
+- Suspicious audio segment identification.
+- Original and suspicious audio comparison.
+- Timestamp-based evidence.
+- Audio transcription with confidence levels.
+Professional feature: Highlight the exact suspicious audio segments on the waveform and provide their corresponding timestamps.
+Module 6: Document and PDF forensics
+help.ocrolus.com
+Features:
+- Fake certificate detection.
+- Fake identity document detection.
+- Fake invoice detection.
+- Fake marks card detection.
+- Fake experience letter detection.
+- Fake offer letter detection.
+- PDF manipulation detection.
+- Text alteration detection.
+- Signature manipulation detection.
+- Font inconsistency detection.
+- Alignment inconsistency detection.
+- Image replacement detection.
+- Document metadata extraction.
+- PDF creation and modification timestamps.
+- OCR-based text extraction.
+- Document structure analysis.
+- Digital signature verification.
+- QR code verification.
+- Barcode verification.
+- Document comparison.
+- Suspicious-region highlighting.
+- Document authenticity scoring.
+Note: This module should identify suspicious inconsistencies, not claim that a document is officially valid without checking the issuing authority.
+Module 7: Scam detection and intelligence
+This is one of the most important modules because the platform should detect more than manipulated media.
+devpost.com
+A. Website and URL scam detection
+- Phishing website detection.
+- Suspicious URL detection.
+- Fake banking website detection.
+- Fake shopping website detection.
+- Fake job portal detection.
+- Fake government website detection.
+- URL shortening analysis.
+- Domain age analysis.
+- SSL certificate analysis.
+- Domain reputation checks.
+- Typosquatting detection.
+- Suspicious redirect detection.
+- Website risk scoring.
+- Domain blacklist checking.
+B. Message scam detection
+- SMS scam detection.
+- WhatsApp scam message analysis.
+- Email phishing detection.
+- Fake lottery message detection.
+- Fake job offer detection.
+- Investment scam detection.
+- Loan scam detection.
+- OTP theft message detection.
+- Impersonation detection.
+- Urgency and manipulation language detection.
+- Suspicious payment request detection.
+- Fraudulent QR code analysis.
+C. Social media scam detection
+- Fake social media profile detection.
+- Impersonation account detection.
+- Fake giveaway detection.
+- Fake advertisement detection.
+- Fraudulent influencer promotion detection.
+- Fake customer support account detection.
+- Suspicious account behaviour analysis.
+- Scam campaign identification.
+D. Financial fraud intelligence
+- UPI scam pattern detection.
+- Fake payment screenshot detection.
+- Fake transaction receipt detection.
+- Payment QR fraud analysis.
+- Investment fraud pattern detection.
+- Suspicious bank message detection.
+- Fake refund message detection.
+- Fraudulent payment link detection.
+The platform should not independently declare a person or bank account fraudulent based only on an AI prediction. It should provide risk indicators and verifiable evidence.
+Module 8: Explainable AI (XAI)
+Core research contribution
+This module makes the project significantly more advanced than an ordinary fake-media detection system.
+
+Features:
+1. Explain why content was classified as suspicious.
+2. Display AI model confidence.
+3. Generate human-readable explanations.
+4. Image manipulation heatmaps.
+5. Grad-CAM visual explanations.
+6. LIME-based explanations where appropriate.
+7. SHAP-based feature explanations.
+8. Suspicious-region identification.
+9. Frame-level explanations.
+10. Audio-segment explanations.
+11. Feature importance visualization.
+12. Compare predictions from multiple models.
+13. Explain which forensic indicators influenced the result.
+14. Identify uncertain predictions.
+15. Display model limitations.
+16. Provide evidence-based conclusions.
+17. Generate an understandable explanation for nontechnical users.
+18. Generate detailed explanations for investigators.
+Example output:
+Image forensic analysis
+Classification
+Suspicious
+87.6%
+Illustrative model confidence, not a verified probability of fraud
+Reasons identified
+- Inconsistent facial texture.
+- Unusual pixel-level patterns.
+- Localized blending artifacts.
+- Metadata does not establish an original source.
+  AI explanation
+The model identified inconsistencies around the facial region. Further verification is recommended before treating the image as manipulated.
+Requires human verification
+Module 9: Content provenance and authenticity verification
+aiphotocheck.com
+This is another major research component of the project.
+
+Features:
+- C2PA Content Credentials verification.
+- Digital signature verification.
+- Source information extraction.
+- Media origin identification where available.
+- Creation timestamp analysis.
+- Editing history inspection where available.
+- Software and device metadata extraction.
+- File hash generation.
+- SHA-256 integrity verification.
+- Perceptual hash generation.
+- Media fingerprint generation.
+- Provenance chain visualization.
+- Original file versus modified file comparison.
+- Content authenticity verification.
+- Metadata consistency checking.
+- Source attribution.
+- Provenance verification status.
+- Cryptographic evidence integrity.
+- Tampering detection after evidence collection.
+- Provenance report generation.
+Important: Content provenance is not the same as detecting fake content. Missing credentials do not prove that content is fake, and valid credentials do not automatically prove that everything depicted is truthful.
+Module 10: Multi-model AI intelligence engine
+Instead of depending on one AI model, develop a system that combines multiple forensic models.
+
+Features:
+- Image detection model.
+- Video detection model.
+- Audio detection model.
+- Document detection model.
+- NLP-based scam detection model.
+- URL classification model.
+- OCR engine.
+- Speech recognition engine.
+- Face analysis model.
+- Ensemble prediction engine.
+- Model comparison engine.
+- Confidence calibration.
+- Model performance evaluation.
+- Automatic model selection based on file type.
+- Model version management.
+- Model monitoring.
+- Model update management.
+- Model drift detection.
+- False-positive analysis.
+- False-negative analysis.
+Professional feature: If two models disagree, the platform should show the disagreement rather than automatically presenting one prediction as the truth.
+Module 11: Cross-modal intelligence
+Advanced research feature
+This feature connects different types of media and checks whether they are consistent with each other.
+
+For example, a video may contain a manipulated face, cloned voice and misleading caption.
+
+Features:
+- Audio-video synchronization checking.
+- Face-to-voice consistency analysis.
+- Video-to-transcript comparison.
+- Image-to-text consistency analysis.
+- Audio-to-text comparison.
+- Caption authenticity analysis.
+- Cross-modal anomaly detection.
+- Multi-modal risk scoring.
+- Evidence correlation.
+- Related media identification.
+- Unified forensic conclusions.
+Example: A video claims that a person said something, but the audio and lip movements do not align. The system flags the inconsistency for further investigation.
+Module 12: Scam intelligence database
+- Store previously detected scam patterns.
+- Maintain suspicious URL records.
+- Maintain known phishing domain records.
+- Store scam message fingerprints.
+- Maintain suspicious media hashes.
+- Identify duplicate scam campaigns.
+- Identify repeated scam templates.
+- Scam category classification.
+- Scam trend analysis.
+- Geographic scam trend visualization where reliable location data exists.
+- Threat severity classification.
+- Intelligence search.
+- Community-submitted scam reports.
+- Analyst verification.
+- False-report handling.
+- Threat intelligence sharing.
+- Export intelligence records.
+- Integration with authorized threat intelligence feeds.
+Module 13: Digital evidence management
+binalyze.com
+This is particularly important if you want the platform to look like a professional forensic investigation product.
+- Unique evidence ID generation.
+- Original evidence preservation.
+- Evidence hash generation.
+- Evidence upload timestamp.
+- Investigator information.
+- Case ID assignment.
+- Evidence categorization.
+- Evidence tagging.
+- Chain-of-custody tracking.
+- Evidence access logs.
+- Evidence modification history.
+- Investigation notes.
+- Evidence linking.
+- Evidence comparison.
+- Evidence export.
+- Secure evidence storage.
+- Evidence integrity verification.
+- Evidence retention policies.
+- Case closure and archiving.
+- Audit trail.
+Module 14: Investigation and case management
+- Create investigation cases.
+- Assign cases to investigators.
+- Add multiple evidence files.
+- Link related investigations.
+- Case priority management.
+- Case status tracking.
+- Investigator comments.
+- Evidence timeline.
+- Investigation activity log.
+- Investigation collaboration.
+- Case-level risk assessment.
+- Case summary generation.
+- Case report export.
+- Case closure.
+- Archived case management.
+Module 15: Risk assessment and scoring engine
+Every analysed file should receive a risk assessment based on multiple indicators.
+
+Possible classifications:
+Score	Risk level
+0–20	Low risk
+21–40	Moderate risk
+41–60	Elevated risk
+61–80	High risk
+81–100	Critical risk
+Features:
+- Unified risk score.
+- Image manipulation risk.
+- Video manipulation risk.
+- Audio manipulation risk.
+- Document tampering risk.
+- Scam risk score.
+- Provenance verification status.
+- Model confidence display.
+- Evidence strength assessment.
+- Risk factor breakdown.
+- Risk trend tracking.
+- Human review recommendation.
+These thresholds should be configurable and calibrated using actual evaluation data. A high risk score is not proof of malicious activity.
+Module 16: Professional dashboard and analytics
+medium.com
+Dashboard features:
+- Total files analysed.
+- Total suspicious files.
+- Total verified provenance records.
+- Total scam attempts detected.
+- Image analysis statistics.
+- Video analysis statistics.
+- Audio analysis statistics.
+- Document analysis statistics.
+- Scam category distribution.
+- Threat severity distribution.
+- Recent investigations.
+- Recent suspicious uploads.
+- Detection accuracy statistics.
+- False-positive statistics.
+- False-negative statistics.
+- Model performance analytics.
+- Daily, weekly and monthly trends.
+- Investigation statistics.
+- Threat intelligence dashboard.
+- Geographic threat visualization where supported.
+Module 17: Automated forensic report generation
+- Generate PDF forensic reports.
+- Generate DOCX reports.
+- Generate JSON reports.
+- Generate CSV summaries.
+- Include original file information.
+- Include file hash.
+- Include analysis timestamp.
+- Include model information and version.
+- Include model confidence.
+- Include forensic indicators.
+- Include XAI heatmaps.
+- Include suspicious video frames.
+- Include audio timestamps.
+- Include provenance results.
+- Include scam intelligence findings.
+- Include risk assessment.
+- Include evidence references.
+- Include investigator comments.
+- Include report verification ID.
+- Generate QR code for report verification.
+- Digital signing of reports.
+- Download and share reports with authorization.
+Module 18: Real-time threat monitoring
+- Live phishing URL monitoring.
+- Suspicious domain monitoring.
+- New scam pattern alerts.
+- Threat intelligence feed monitoring.
+- New media analysis notifications.
+- Suspicious content alerts.
+- Email notifications.
+- In-app notifications.
+- Admin alerts.
+- High-risk case alerts.
+- Scheduled threat reports.
+- Alert management.
+- Alert history.
+- Alert prioritization.
+For a final-year implementation, use a controlled set of threat feeds and test sources rather than trying to monitor the entire internet.
+Module 19: Admin panel
+- Manage users.
+- Manage investigators.
+- Manage user roles.
+- Manage permissions.
+- Manage uploaded files.
+- Manage evidence records.
+- Manage investigation cases.
+- Manage AI models.
+- Manage model versions.
+- Manage threat intelligence feeds.
+- Manage reported scams.
+- Manage false reports.
+- View system analytics.
+- View system logs.
+- Monitor server health.
+- Monitor API usage.
+- Manage storage.
+- Configure retention policies.
+- Manage system settings.
+- Suspend suspicious accounts.
+- Audit administrator activities.
+Module 20: API and external integrations
+- REST API.
+- API authentication.
+- API rate limiting.
+- API documentation.
+- Swagger/OpenAPI support.
+- Webhook integration.
+- C2PA verification libraries.
+- VirusTotal integration where permitted.
+- URL reputation services.
+- Threat intelligence feeds.
+- OCR integration.
+- Speech-to-text integration.
+- Email notification services.
+- Cloud object storage.
+- SIEM integration.
+- Browser extension integration.
+- Third-party application integration.
+3. Advanced features to make it a research-level project
+These are the features that can distinguish your project from ordinary college projects.
+Advanced AI capabilities
+1. Multimodal transformer-based forensic analysis.
+2. Explainable ensemble AI.
+3. Cross-modal manipulation detection.
+4. Zero-shot anomaly detection.
+5. Few-shot scam classification.
+6. Unknown deepfake detection.
+7. Adversarial robustness testing.
+8. Confidence calibration.
+9. Uncertainty-aware prediction.
+10. Out-of-distribution detection.
+11. Continual learning with controlled model updates.
+12. Federated learning for privacy-preserving collaboration.
+    
+    Advanced forensic capabilities
+13. Cryptographic provenance verification.
+14. Evidence integrity verification.
+15. Tamper-evident audit logs.
+16. Forensic relationship graphs.
+17. Media lineage visualization.
+18. Duplicate media cluster detection.
+19. Cross-platform scam campaign correlation.
+20. Automated evidence correlation.
+    
+    Advanced security capabilities
+21. Encryption at rest and in transit.
+22. Zero-trust access controls.
+23. Secure evidence vault.
+24. Malware scanning of uploads.
+25. Rate limiting and abuse prevention.
+26. Audit logging.
+27. Data retention and deletion controls.
+28. Privacy-preserving analysis.
+4. Recommended technology stack
+For this project, I recommend a Python-based AI backend and a modern web frontend.
+Component	Recommended technology
+Frontend	React.js / Next.js
+UI styling	Tailwind CSS
+Backend	Python FastAPI
+AI/ML	PyTorch, TensorFlow
+Image processing	OpenCV, Pillow
+Video processing	FFmpeg, OpenCV
+Audio processing	Librosa
+NLP	Transformers, Hugging Face
+OCR	PaddleOCR / Tesseract
+Explainable AI	SHAP, LIME, Grad-CAM
+Database	PostgreSQL
+Search	Elasticsearch / OpenSearch
+Cache	Redis
+Background jobs	Celery
+File storage	MinIO / AWS S3
+Authentication	JWT, OAuth 2.0
+Provenance	C2PA verification tools
+Visualization	Plotly, Recharts
+Deployment	Docker, Nginx
+Version control	Git and GitHub
+5. Recommended AI models and algorithms
+These are potential model families and tools to investigate. You should benchmark them on your chosen datasets before selecting the final models.
+Task	Potential models/techniques
+AI image detection	CNN, Vision Transformer
+Image manipulation	EfficientNet, U-Net
+Deepfake detection	XceptionNet, EfficientNet
+Video detection	3D CNN, Video Transformer
+Audio deepfake	AASIST, RawNet2
+Speech recognition	Whisper
+Scam messages	BERT, RoBERTa
+URL detection	XGBoost, Random Forest
+Document forgery	CNN, OCR and image analysis
+Explainability	Grad-CAM, SHAP, LIME
+Provenance	C2PA, SHA-256
+Anomaly detection	Isolation Forest, Autoencoder
+6. Professional user interface pages
+Your website should have the following pages:
+Application navigation structure
+1. Landing Page — Product introduction, features, use cases and demo.
+2. Login / Registration — Secure account access.
+3. Main Dashboard — Analytics and threat overview.
+4. Upload Center — Upload and analyse all media types.
+5. Image Forensics — Image detection and heatmaps.
+6. Video Forensics — Frame-level investigation.
+7. Audio Forensics — Voice analysis and spectrograms.
+8. Document Forensics — PDF and certificate verification.
+9. Scam Detection — URLs, messages, QR codes and websites.
+10. Explainable AI — Visual and textual explanations.
+11. Content Provenance — Source and authenticity verification.
+12. Threat Intelligence — Scam database and intelligence.
+13. Investigation Cases — Evidence and case management.
+14. Forensic Reports — Generate and download reports.
+15. Notifications — Threat and investigation alerts.
+16. User Profile — Personal settings and history.
+17. Admin Panel — Platform and system administration.
+7. Datasets required for the project
+You need genuine research datasets to train and evaluate your AI models.
+Dataset	Purpose
+FaceForensics++	Deepfake video detection
+DFDC	Deepfake detection
+Celeb-DF	Deepfake video detection
+DFFD	Fake face detection
+CASIA Image Tampering	Image manipulation
+Columbia Image Splicing	Image forgery
+ASVspoof	Synthetic speech and spoofing
+WaveFake	Fake audio detection
+FakeAVCeleb	Audio-video deepfake detection
+PhishTank	Phishing URL intelligence
+URLhaus	Malicious URL intelligence
+SMS Spam Collection	Spam and scam message classification
+CIC-IDS datasets	Network intrusion research
+Always check dataset licenses and permitted research use. Keep training, validation and testing sets separated to avoid data leakage.
+8. Testing and performance evaluation
+A professional project must demonstrate that its AI actually works.
+
+Include:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- ROC-AUC.
+- Confusion matrix.
+- False-positive rate.
+- False-negative rate.
+- Model inference time.
+- Memory usage.
+- Throughput.
+- Robustness to compression.
+- Performance on unseen datasets.
+- Cross-dataset generalization.
+- Explainability quality evaluation.
+- Provenance verification test cases.
+- API security testing.
+- Load testing.
+You should report individual performance for image, video, audio, documents and scam detection rather than combining everything into one accuracy number.
+9. Suggested complete project workflow
+devpost.com
+The system should work like this:
+          USER / INVESTIGATOR
+                  |
+                  v
+           MEDIA UPLOAD
+                  |
+                  v
+        FILE TYPE IDENTIFICATION
+                  |
+                  v
+       SECURE EVIDENCE STORAGE
+                  |
+                  v
+        MULTIMODAL PROCESSING
+                  |
+       +----------+----------+
+       |          |          |
+       v          v          v
+     IMAGE      VIDEO      AUDIO
+     AI         AI         AI
+       |          |          |
+       +----------+----------+
+                  |
+           DOCUMENT AI
+                  |
+           SCAM DETECTION
+                  |
+                  v
+       CONTENT PROVENANCE CHECK
+                  |
+                  v
+        ENSEMBLE AI ENGINE
+                  |
+                  v
+         EXPLAINABLE AI
+                  |
+                  v
+       FORENSIC RISK ASSESSMENT
+                  |
+                  v
+       HUMAN INVESTIGATOR REVIEW
+                  |
+                  v
+        FORENSIC REPORT GENERATION
+                  |
+                  v
+           CASE MANAGEMENT
+10. Final-year project versus professional product
+You should distinguish the features needed to successfully complete your engineering project from those you can develop into a commercial-grade platform.
+Feature	Final-year version	Professional version
+Image detection	Multiple models	Advanced ensemble
+Video detection	Frame-level analysis	Temporal multimodal analysis
+Audio detection	Deepfake detection	Advanced speaker and speech forensics
+Document analysis	OCR and tampering	Advanced document verification
+Scam detection	URL and message analysis	Integrated threat intelligence
+Explainable AI	Grad-CAM and SHAP	Multi-model explanations
+Provenance	SHA-256 and C2PA	Full provenance ecosystem
+Reports	PDF generation	Signed forensic reports
+Dashboard	Analytics	Enterprise SOC dashboard
+Security	JWT and RBAC	Zero-trust architecture
+Storage	Local/MinIO	Distributed encrypted storage
+Case management	Basic cases	Collaborative investigations
+11. My recommended development priority
+Don't attempt to implement all 28 feature areas at once. Build the project in stages.
+Development roadmap
+1. Phase 1 – Core platform
+   
+   Authentication, dashboard, upload center, database, secure storage and file processing.
+2. Phase 2 – Forensic AI
+   
+   Image, video, audio and document manipulation detection.
+3. Phase 3 – Scam intelligence
+   
+   URL detection, phishing detection, SMS scam classification, fake payment screenshot analysis.
+4. Phase 4 – Explainable AI
+   
+   Grad-CAM, SHAP, heatmaps, suspicious-region highlighting and understandable explanations.
+5. Phase 5 – Content provenance
+   
+   SHA-256, C2PA verification, metadata analysis and provenance reports.
+6. Phase 6 – Professional investigation
+   
+   Case management, evidence preservation, chain of custody and report generation.
+7. Phase 7 – Production readiness
+   
+   Docker, testing, security, monitoring, deployment and API documentation.
+12. What will make this project stand out during your final-year evaluation?
+I recommend making these 10 features your signature innovations:
+Top 10 signature features
+Recommended
+01
+Universal Media Forensics
+
+Analyse image, video, audio and documents in one platform.
+02
+AI Deepfake Detection
+
+Identify manipulated and synthetic media.
+03
+Visual Manipulation Heatmaps
+
+Highlight suspicious regions and frames.
+04
+Multimodal Scam Detection
+
+Connect media forensics with fraud detection.
+05
+Explainable AI Engine
+
+Explain why the model made its prediction.
+06
+C2PA Content Provenance
+
+Verify available content credentials and signatures.
+07
+Digital Evidence Vault
+
+Preserve evidence with cryptographic integrity checks.
+08
+Cross-Modal Verification
+
+Compare audio, video, text and visual consistency.
+09
+Scam Intelligence Network
+
+Connect repeated scam patterns and indicators.
+10
+Automated Forensic Reports
+
+Produce structured investigation reports.
+13. Expected final deliverables
+At the end of development, your project should contain:
+1. Fully functional web application.
+2. AI image detection model.
+3. AI video detection model.
+4. AI audio detection model.
+5. Document forensic analysis module.
+6. Scam detection engine.
+7. Explainable AI engine.
+8. Content provenance verification module.
+9. Digital evidence management system.
+10. Investigation and case management.
+11. Admin dashboard.
+12. Forensic report generator.
+13. REST API documentation.
+14. Training and evaluation datasets documentation.
+15. Model evaluation results.
+16. Complete project source code.
+17. Database schema and architecture diagrams.
+18. Project report and research methodology.
+19. Deployment documentation.
+20. Demonstration with real and manipulated test samples.
+My final recommendation
+Recommended project direction
+Build this as a Unified Digital Forensics and Scam Intelligence System, rather than just a deepfake detection website.
+
+Your platform should have three major pillars:
+DETECT
+
+Detect fake and manipulated content.
+EXPLAIN
+
+Explain suspicious patterns using AI.
+VERIFY
+
+Verify provenance and preserve evidence.
+Suggested project title:
+
+Multimodal Digital Media Forensics and Scam Intelligence Platform Using Explainable Artificial Intelligence and Content Provenance.
+
+This gives you a substantial final-year project with research potential and a foundation for a real cybersecurity product.
+
+Next step: I can create the complete professional project folder structure covering every module above, including frontend, backend, AI models, datasets, APIs, database, security, testing, deployment and documentation, without leaving out any major component.
+
+This is perfect. Thankyou 
+I want to add a open ai chat bot like Jarvis in Marvel moives which replies to the commands 
+A additional to make it professional and High level
+Absolutely! This would be an excellent addition. I recommend making it a dedicated AI Forensic Assistant named JARVIS inside your Multimodal Digital Media Forensics and Scam Intelligence Platform.
+
+Instead of an ordinary chatbot, it should behave like an intelligent cybersecurity assistant that can understand voice commands, analyse investigation results, navigate your platform, execute authorized actions and communicate with you naturally.
+
+Think of it as your own forensic version of Marvel's JARVIS.
+Introducing JARVIS – AI Forensic Intelligence Assistant
+jarvis.institute
+New Major Platform Module
+ Advanced AI Integration
+
+
+Proposed name: JARVIS – Joint AI Research and Verification Intelligence System.
+
+Its purpose is to become the central intelligence layer connecting all your platform modules.
+1. Core JARVIS capabilities
+JARVIS Command Centre
+J.A.R.V.I.S.
+AI FORENSIC INTELLIGENCE SYSTEM
+Illustrative interface concept
+Voice assistant
+Ready
+Forensic intelligence
+Connected
+Threat monitoring
+Active
+"Good evening. JARVIS is ready. How may I assist with your investigation?"
+Main capabilities
+- Natural language conversation.
+- Voice input and voice responses.
+- Execute platform commands.
+- Access authorized investigation data.
+- Analyse forensic reports.
+- Generate summaries and recommendations.
+- Control platform navigation.
+- Provide real-time investigation assistance.
+Module 21: JARVIS AI assistant – complete feature list
+A. OpenAI-powered conversational intelligence
+- OpenAI API integration.
+- Natural language understanding.
+- Context-aware conversations.
+- Multi-turn conversations.
+- Conversation memory with user controls.
+- Contextual question answering.
+- Technical cybersecurity explanations.
+- Investigation-related question answering.
+- Follow-up question understanding.
+- Multilingual conversations.
+- English and Indian language support.
+- Custom system instructions.
+- Conversation history.
+- Multiple conversation sessions.
+- User-specific assistant settings.
+- Streaming responses.
+- Intelligent response generation.
+B. Voice-controlled assistant
+vivago.ai
+- Microphone activation.
+- Speech-to-text conversion.
+- Text-to-speech conversion.
+- Natural voice responses.
+- Wake-word support (optional).
+- Push-to-talk functionality.
+- Voice command recognition.
+- Voice command confirmation.
+- Continuous conversation mode.
+- Voice interruption support.
+- Adjustable speaking speed.
+- Voice selection.
+- Multilingual speech recognition.
+- Voice command history.
+- Noise filtering.
+- Background voice activity detection.
+Example:
+
+You: "JARVIS, analyse this image."
+
+JARVIS: "Certainly. I am processing the uploaded image. Image manipulation analysis is complete. I identified three suspicious regions. Would you like me to display the forensic heatmap?"
+C. Complete platform control using commands
+This is what will make JARVIS special.
+
+JARVIS should be able to operate your entire application through natural language.
+Voice/text command	JARVIS action
+Open dashboard	Navigate to dashboard
+Analyse this image	Start image analysis
+Analyse this video	Start video analysis
+Check this audio	Start audio forensics
+Scan this PDF	Start document analysis
+Check this URL	Start phishing analysis
+Show suspicious files	Display flagged evidence
+Show today's reports	Open today's reports
+Generate forensic report	Create a report
+Show threat statistics	Open analytics
+Create investigation	Start a new case
+Search investigation 105	Retrieve authorized case
+Show my recent activities	Display activity history
+Explain this result	Explain AI prediction
+Compare these two images	Start image comparison
+Verify file integrity	Recalculate and compare hash
+Check content credentials	Start provenance verification
+D. Advanced forensic intelligence
+JARVIS should understand all the platform's AI modules.
+- Explain image manipulation results.
+- Explain deepfake detection results.
+- Explain suspicious audio patterns.
+- Explain suspicious video frames.
+- Explain document inconsistencies.
+- Explain phishing detection results.
+- Interpret forensic heatmaps.
+- Compare multiple AI model predictions.
+- Identify conflicting model outputs.
+- Summarize investigation evidence.
+- Identify possible relationships between evidence.
+- Suggest additional forensic tests.
+- Recommend investigation priorities.
+- Generate investigation summaries.
+- Answer questions about forensic reports.
+E. Investigation management through JARVIS
+Example commands:
+- "Create a new investigation named Online Job Scam."
+- "Add this image to the current case."
+- "Show all evidence associated with this investigation."
+- "Summarize the investigation."
+- "Find similar scam messages in our database."
+- "Generate the final investigation report."
+- "Show the evidence upload history."
+- "Which cases are awaiting investigator review?"
+JARVIS should use the same role-based permissions as the normal application.
+F. Threat intelligence assistant
+- Explain new scam patterns.
+- Search known phishing indicators.
+- Identify repeated scam campaigns.
+- Summarize threat intelligence feeds.
+- Explain suspicious URLs.
+- Search suspicious domains.
+- Summarize scam reports.
+- Compare new reports with historical records.
+- Identify emerging threat categories.
+- Provide recommended defensive actions.
+- Generate daily threat summaries.
+- Alert investigators to important changes.
+G. Intelligent dashboard assistant
+JARVIS should provide analytics conversationally.
+
+Examples:
+- "How many images have we analysed?"
+- "How many deepfake videos were detected this month?"
+- "Which scam category is increasing?"
+- "Show the last 10 high-risk investigations."
+- "Compare this month's results with last month."
+- "Which AI model has the highest false-positive rate?"
+- "Generate a weekly security summary."
+H. Automated task execution
+JARVIS should be able to perform authorized actions, not just give answers.
+- Navigate between modules.
+- Start forensic analysis.
+- Generate reports.
+- Create cases.
+- Add evidence to cases.
+- Search the evidence database.
+- Export authorized results.
+- Create investigation notes.
+- Assign investigation tasks.
+- Send notifications.
+- Update case status.
+- Generate analytics summaries.
+- Schedule recurring threat summaries.
+For sensitive actions, it should ask for confirmation before executing.
+I. Personalized assistant
+- Remember user-approved preferences.
+- Remember preferred report format.
+- Remember frequently used commands.
+- Custom assistant name.
+- Custom voice.
+- Custom language.
+- Personal command shortcuts.
+- Recent conversation recovery.
+- User-controlled memory.
+- Different assistant profiles for investigators and administrators.
+J. Futuristic interface
+11
+- Animated circular AI interface.
+- Audio waveform visualization.
+- Voice listening animation.
+- Thinking animation.
+- Speaking animation.
+- Live command transcript.
+- Chat window.
+- Expandable assistant panel.
+- Floating JARVIS button on every page.
+- Full-screen assistant mode.
+- Dark futuristic theme.
+- Keyboard shortcut activation.
+- Minimize and maximize assistant.
+- Voice and text interaction switching.
+- Live system activity display.
+- Notifications and alerts.
+2. Advanced JARVIS intelligence features
+These will take the assistant beyond a normal OpenAI chatbot.
+Feature	What it does
+Function calling	Executes real application functions
+RAG	Answers using your project database and documents
+Agentic workflows	Completes multi-step investigation tasks
+Context awareness	Understands which page or case you are viewing
+Multimodal input	Understands images, audio and supported documents
+Long-term memory	Recalls user-approved information
+Tool orchestration	Coordinates different forensic AI models
+Self-checking	Checks tool outputs before reporting completion
+Human approval	Requests confirmation for sensitive actions
+Audit tracking	Records actions executed by the assistant
+Example of agentic workflow:
+
+You: "JARVIS, investigate this suspicious video."
+
+JARVIS automatically:
+1. Identifies the uploaded video.
+2. Generates its SHA-256 hash.
+3. Extracts video metadata.
+4. Extracts keyframes.
+5. Runs deepfake detection.
+6. Analyses audio.
+7. Checks audio-video synchronization.
+8. Checks available content credentials.
+9. Combines the findings.
+10. Generates explainable forensic results.
+11. Creates an investigation summary.
+12. Asks whether you want to save everything as a case.
+This is much more impressive than simply asking ChatGPT a question.
+3. JARVIS architecture and OpenAI integration
+medium.com
+I recommend using OpenAI as the conversational intelligence layer, while keeping your forensic detection models in your own backend.
+Component	Technology
+AI brain	OpenAI API
+Conversation	OpenAI Responses API
+Voice recognition	Speech-to-text API
+Voice generation	Text-to-speech API
+Backend	FastAPI
+Command execution	Function/tool calling
+Context retrieval	RAG
+Vector database	pgvector
+Main database	PostgreSQL
+Voice interface	Web Audio API
+Live communication	WebSockets
+Background tasks	Celery and Redis
+Important architecture principle:
+
+OpenAI should not be responsible for deciding whether evidence is genuine. Your specialist forensic models should perform the actual detection. JARVIS should coordinate those models, interpret their outputs and communicate the results.
+4. JARVIS command execution architecture
+           USER
+             |
+       Voice / Text
+             |
+             v
+       JARVIS INTERFACE
+             |
+             v
+       SPEECH RECOGNITION
+             |
+             v
+       OPENAI INTELLIGENCE
+             |
+             v
+       INTENT UNDERSTANDING
+             |
+             v
+       PERMISSION VALIDATION
+             |
+             v
+       TOOL / FUNCTION CALLING
+             |
+       +-----+------+------+
+       |     |      |      |
+       v     v      v      v
+     IMAGE  VIDEO  AUDIO  SCAM
+      AI     AI     AI     AI
+       |     |      |      |
+       +-----+------+------+
+             |
+             v
+       RESULTS PROCESSING
+             |
+             v
+       EXPLANATION ENGINE
+             |
+             v
+       VOICE / TEXT RESPONSE
+             |
+             v
+            USER
+5. Example: Real JARVIS conversation
+Live investigation simulation
+You
+"JARVIS, scan this video for deepfake manipulation."
+JARVIS
+"Certainly. I will begin video forensic analysis, including facial manipulation, frame consistency and audio-video synchronization."
+Analysis pipeline
+Simulation
+Metadata extraction
+Completed
+Frame extraction
+Completed
+Deepfake analysis
+Completed
+Audio analysis
+Completed
+Synchronization check
+Completed
+Explainable AI analysis
+Completed
+JARVIS
+"Analysis is complete. The video has suspicious facial-region inconsistencies. I also detected an audio-video synchronization anomaly. These findings warrant further verification."
+Human review recommended
+Illustrative conversation and results, not an actual forensic analysis.
+6. Security rules for JARVIS
+Because JARVIS will have access to sensitive digital evidence, it must have strict security controls.
+Security feature	Requirement
+Authentication	Verify logged-in user
+Authorization	Check user permissions before every action
+API security	Keep OpenAI API key on backend
+Confirmation	Confirm sensitive operations
+Audit logs	Record every executed command
+Data privacy	Avoid sending unnecessary evidence to external APIs
+Evidence integrity	Never overwrite original evidence
+Prompt injection protection	Treat uploaded content as untrusted
+Rate limiting	Prevent command abuse
+Data deletion	Allow authorized deletion under retention policies
+For example:
+- "JARVIS, show me the report." — Can execute directly if authorized.
+- "JARVIS, delete this investigation." — Must ask for confirmation and check permissions.
+- "JARVIS, share this confidential evidence." — Must verify the recipient and authorization.
+7. Add these folders to your project structure
+I recommend creating a separate JARVIS module rather than mixing chatbot code with your forensic detection code.
+backend/
+│
+├── app/
+│   ├── modules/
+│   │   ├── jarvis/
+│   │   │   ├── __init__.py
+│   │   │   ├── routes.py
+│   │   │   ├── assistant.py
+│   │   │   ├── openai_client.py
+│   │   │   ├── conversation_manager.py
+│   │   │   ├── context_manager.py
+│   │   │   ├── memory_manager.py
+│   │   │   ├── intent_classifier.py
+│   │   │   ├── command_executor.py
+│   │   │   ├── tool_registry.py
+│   │   │   ├── permission_manager.py
+│   │   │   ├── confirmation_manager.py
+│   │   │   ├── response_generator.py
+│   │   │   ├── rag_engine.py
+│   │   │   ├── knowledge_retriever.py
+│   │   │   ├── voice_manager.py
+│   │   │   ├── speech_to_text.py
+│   │   │   ├── text_to_speech.py
+│   │   │   ├── notification_manager.py
+│   │   │   ├── workflow_orchestrator.py
+│   │   │   ├── audit_logger.py
+│   │   │   │
+│   │   │   ├── tools/
+│   │   │   │   ├── image_tools.py
+│   │   │   │   ├── video_tools.py
+│   │   │   │   ├── audio_tools.py
+│   │   │   │   ├── document_tools.py
+│   │   │   │   ├── scam_tools.py
+│   │   │   │   ├── provenance_tools.py
+│   │   │   │   ├── investigation_tools.py
+│   │   │   │   ├── report_tools.py
+│   │   │   │   └── analytics_tools.py
+│   │   │   │
+│   │   │   ├── prompts/
+│   │   │   │   ├── system_prompt.py
+│   │   │   │   ├── forensic_prompt.py
+│   │   │   │   ├── scam_prompt.py
+│   │   │   │   └── report_prompt.py
+│   │   │   │
+│   │   │   └── schemas/
+│   │   │       ├── command_schema.py
+│   │   │       ├── chat_schema.py
+│   │   │       └── response_schema.py
+│   │
+│   └── ...
+│
+frontend/
+│
+├── src/
+│   ├── components/
+│   │   └── jarvis/
+│   │       ├── JarvisAssistant.jsx
+│   │       ├── JarvisOrb.jsx
+│   │       ├── JarvisChat.jsx
+│   │       ├── JarvisVoice.jsx
+│   │       ├── JarvisWaveform.jsx
+│   │       ├── JarvisStatus.jsx
+│   │       ├── JarvisCommandBar.jsx
+│   │       ├── JarvisHistory.jsx
+│   │       └── JarvisConfirmation.jsx
+│   │
+│   ├── hooks/
+│   │   ├── useJarvis.js
+│   │   ├── useVoiceRecognition.js
+│   │   └── useJarvisCommands.js
+│   │
+│   └── services/
+│       ├── jarvisApi.js
+│       └── voiceApi.js
+8. Development roadmap for JARVIS
+Phase	Development
+1	OpenAI chatbot integration
+2	Voice input and voice output
+3	Futuristic JARVIS interface
+4	Platform navigation commands
+5	Forensic AI tool integration
+6	Function calling and command execution
+7	RAG and investigation knowledge
+8	Multi-step agentic workflows
+9	Security, permissions and audit logging
+10	Performance testing and deployment
+9. Final project architecture
+With JARVIS included, your project will have these major divisions:
+Unified AI Forensics Platform
+JARVIS AI COMMAND CENTRE
+
+Voice • Chat • Intelligence • Automation • Agentic workflows
+Image Forensics
+Video Forensics
+Audio Forensics
+Document Forensics
+Scam Intelligence
+Explainable AI
+Content Provenance
+Cross-Modal AI
+INVESTIGATION & EVIDENCE MANAGEMENT
+
+Cases • Reports • Evidence vault • Chain of custody
+SECURITY & ADMINISTRATION
+
+RBAC • API • Audit logs • Monitoring • Deployment
+10. My additional recommendation: Three JARVIS modes
+Make JARVIS operate in three different modes.
+1. Personal Assistant Mode
+Everyday commands
+- Voice conversations.
+- Application navigation.
+- Dashboard information.
+- General questions.
+2. Forensic Investigator Mode
+Professional analysis
+- Analyse evidence.
+- Explain forensic results.
+- Investigate scam patterns.
+- Generate reports.
+3. Command Centre Mode
+Advanced automation
+- Monitor threat feeds.
+- Manage investigations.
+- Coordinate multiple AI models.
+- Generate intelligence summaries.
+Final vision
+Your project will now combine two powerful systems:
+1. Multimodal Digital Forensics Engine – The actual intelligence that detects, analyses and verifies digital content.
+2. JARVIS AI Assistant – The conversational intelligence that controls the platform, coordinates its tools and assists investigators.
+My strongest recommendation is to make JARVIS accessible from every page using a floating animated assistant, with both voice and text interaction.
+
+That way, an investigator won't need to manually navigate 20 different modules. They can simply tell JARVIS what they want done.
+
+One important distinction: JARVIS should be the intelligent operator of your platform, not the forensic authority. Detection decisions must remain grounded in actual model outputs, provenance evidence and human review.
+
+This will give your project the foundation of a professional AI-powered digital forensics and cybersecurity investigation platform.
+
+What else u think should be there to make it international level High level professional level
+Your project is already ambitious. But if the goal is to make it an international-level cybersecurity and digital forensics platform, I would take it one step further.
+
+I would stop thinking of it as just a college project and design it as a product that could eventually be used by:
+- Cybercrime investigation departments.
+- Digital forensic laboratories.
+- Banks and financial institutions.
+- Cybersecurity companies.
+- Government agencies.
+- Media verification organizations.
+- Corporate security teams.
+- Digital evidence investigators.
+My recommendation is to add another layer above your existing forensic engine and JARVIS: an Enterprise Intelligence, Global Threat Collaboration and Autonomous Investigation Layer.
+
+Here are the additional capabilities I would add without unnecessarily duplicating your existing features.
+1. International-grade features to add
+Next-generation platform capabilities
+Global Threat Intelligence
+
+Worldwide threat correlation and intelligence sharing.
+AI Agent Network
+
+Multiple specialist AI agents working together.
+Forensic Evidence Standards
+
+Auditable, verifiable evidence workflows.
+Enterprise Security
+
+Zero trust, compliance and governance.
+Advanced Research Lab
+
+New deepfake and fraud detection research.
+Automated Investigations
+
+Coordinated multi-stage forensic workflows.
+2. Global Threat Intelligence Network (GTIN)
+Very high priority
+01net.it
+Create a worldwide intelligence system that can connect information about scam campaigns, malicious domains, manipulated media and known threat indicators.
+
+Features:
+1. Global threat intelligence dashboard.
+2. International phishing database integration.
+3. Malicious domain intelligence.
+4. Suspicious IP intelligence.
+5. Scam campaign tracking.
+6. Threat actor indicator correlation, without unsupported identity attribution.
+7. Cross-country threat trend analysis.
+8. Global scam pattern comparison.
+9. International threat feeds.
+10. Threat intelligence source reliability scoring.
+11. Duplicate threat indicator detection.
+12. Threat intelligence sharing.
+13. Threat feed ingestion.
+14. Automated indicator enrichment.
+15. Country-level threat visualization.
+16. Historical threat campaign tracking.
+17. Emerging scam detection.
+18. Intelligence source attribution.
+19. STIX 2.1 support.
+20. TAXII 2.1 integration.
+Special feature: If a suspicious website or scam message is submitted in India, JARVIS could compare its indicators with known threat intelligence from other countries and identify possible similarities.
+3. Multi-Agent AI Intelligence System
+One of my strongest recommendations
+Instead of one JARVIS model performing every task, create a team of specialist AI agents.
+hundredsolutions.com
+AI agent	Responsibility
+JARVIS Core	Main assistant and coordinator
+Image Agent	Image manipulation detection
+Video Agent	Deepfake video detection
+Audio Agent	Voice and audio forensics
+Document Agent	PDF and document verification
+Scam Agent	Phishing and fraud detection
+Provenance Agent	Content authenticity verification
+Intelligence Agent	Threat intelligence analysis
+Evidence Agent	Evidence integrity and case management
+Report Agent	Forensic report generation
+Research Agent	Research and model evaluation
+Compliance Agent	Privacy and regulatory checks
+Additional features:
+- Agent-to-agent communication.
+- Task distribution.
+- Parallel model execution.
+- Shared investigation context.
+- Agent performance monitoring.
+- Agent disagreement resolution.
+- Agent confidence comparison.
+- Agent execution logs.
+- Human approval checkpoints.
+- Automatic workflow recovery.
+- Task prioritization.
+- Specialist agent selection.
+Example:
+
+You say:
+
+"JARVIS, investigate this suspected celebrity deepfake video and prepare an international-level forensic report."
+
+JARVIS assigns work to video, audio, provenance, scam intelligence and evidence agents, collects their findings and prepares a combined report.
+
+Each agent must return traceable findings, not unsupported conclusions.
+4. International Digital Evidence Standards
+This is essential if you want to position the platform as professional forensic software.
+redactor.com
+Add support for relevant standards and frameworks:
+Standard/framework	Purpose
+ISO/IEC 27001	Information security management
+ISO/IEC 27037	Digital evidence identification, collection, acquisition and preservation
+ISO/IEC 27041	Assurance of digital investigation methods
+ISO/IEC 27042	Digital evidence analysis and interpretation
+ISO/IEC 27043	Incident investigation principles
+NIST Cybersecurity Framework 2.0	Cybersecurity risk management
+NIST AI RMF	AI risk management
+C2PA	Content provenance and credentials
+STIX 2.1	Threat intelligence representation
+TAXII 2.1	Threat intelligence exchange
+Add these capabilities:
+- Standardized evidence acquisition records.
+- Forensic evidence handling procedures.
+- Chain-of-custody documentation.
+- Evidence hash verification.
+- Evidence authenticity records.
+- Forensic examination logs.
+- Reproducible analysis records.
+- Investigator identification.
+- Evidence transfer records.
+- Analysis methodology documentation.
+- Evidence retention policies.
+- Tamper-evident audit trails.
+- Evidence export packages.
+Important: Supporting a standard is not the same as being certified or accredited. Certification and forensic laboratory accreditation require separate audits and processes.
+5. Advanced Cybersecurity Defence Centre
+darkgridsecurity.com
+Add an enterprise-grade Security Operations Centre (SOC) component.
+
+Features:
+- SIEM integration.
+- Security event monitoring.
+- Centralized log management.
+- Threat detection alerts.
+- Suspicious login detection.
+- Unusual API activity detection.
+- Insider threat indicators.
+- Suspicious file upload detection.
+- Malware scanning.
+- File quarantine.
+- Security incident management.
+- Automated alert prioritization.
+- Threat response workflows.
+- Security audit logs.
+- Vulnerability monitoring.
+- System health monitoring.
+- Intrusion detection integration.
+- Security posture dashboard.
+- Incident response playbooks.
+You can integrate with established security products rather than rebuilding an entire SIEM.
+6. Advanced Digital Forensic Laboratory
+This is a separate capability from ordinary image, audio and video detection.
+belkasoft.com
+Add:
+
+A. File system forensics
+- File metadata investigation.
+- File signature analysis.
+- Deleted-file recovery where supported.
+- File carving.
+- Duplicate file analysis.
+- Archive analysis.
+- File timeline reconstruction.
+B. Browser forensics
+- Browser history analysis from authorized forensic exports.
+- Download history analysis.
+- Cookie analysis.
+- Cache analysis.
+- URL activity reconstruction.
+C. Email forensics
+- Email header analysis.
+- Sender authentication analysis.
+- SPF, DKIM and DMARC checks.
+- Phishing attachment analysis.
+- Email timeline reconstruction.
+D. Mobile evidence analysis
+- Authorized mobile forensic export analysis.
+- Message export analysis.
+- Media metadata examination.
+- Application activity export analysis.
+- Evidence timeline correlation.
+E. Network forensics
+- PCAP file analysis.
+- Network traffic inspection.
+- DNS investigation.
+- Suspicious connection identification.
+- Network event correlation.
+Keep the mobile and file-system modules focused on lawfully acquired evidence and authorized exports, not unauthorized device access.
+7. Global AI Governance and Responsible AI Centre
+Essential for international adoption
+A professional AI platform must prove that its models are reliable, explainable, fair and appropriately governed.
+
+Features:
+- AI model registry.
+- Model version tracking.
+- Dataset provenance.
+- Dataset quality monitoring.
+- Bias detection.
+- Fairness evaluation.
+- Model drift monitoring.
+- Model performance comparison.
+- Explainability evaluation.
+- Confidence calibration.
+- Uncertainty reporting.
+- Out-of-distribution detection.
+- Adversarial robustness testing.
+- Human oversight.
+- AI decision audit logs.
+- Model rollback.
+- AI incident reporting.
+- Model risk classification.
+- AI governance dashboard.
+- AI evaluation documentation.
+- Responsible AI policies.
+Special feature: AI Model Trust Score
+
+Every AI model should have its own performance profile showing its test datasets, precision, recall, false-positive rate, known limitations and last validation date.
+
+Never use one generic trust score to imply that a model is universally reliable.
+8. International language and accessibility system
+Your platform should be usable across different countries.
+
+Features:
+- English.
+- Hindi.
+- Kannada.
+- Tamil.
+- Telugu.
+- Malayalam.
+- Spanish.
+- French.
+- German.
+- Arabic.
+- Chinese.
+- Japanese.
+- Automatic language detection.
+- Multilingual scam message analysis.
+- Multilingual OCR.
+- Multilingual speech recognition.
+- Multilingual JARVIS responses.
+- Right-to-left language support.
+- Regional date and time formats.
+- Currency-aware scam analysis.
+- Accessibility support.
+- Screen reader compatibility.
+- Keyboard-only navigation.
+- Adjustable text sizes.
+- High-contrast mode.
+Special feature: A user uploads a scam message written in another language. JARVIS translates it, explains the suspicious elements and provides the original-language evidence alongside the translation.
+9. Digital Investigation Graph and Relationship Intelligence
+helpnetsecurity.com
+Build an interactive graph that connects different pieces of evidence.
+
+Features:
+- Evidence relationship graph.
+- Suspicious domain relationships.
+- Duplicate image relationships.
+- Related video identification.
+- Similar scam message identification.
+- Shared file hash identification.
+- Email domain relationship analysis.
+- Campaign relationship mapping.
+- Investigation timeline correlation.
+- Entity relationship visualization.
+- Evidence similarity search.
+- Graph-based threat discovery.
+- Cross-case intelligence correlation.
+Example:
+
+A suspicious job advertisement, website, phone number and payment QR code may be linked through multiple investigations.
+
+The graph should reveal those relationships and show the underlying evidence supporting each connection.
+10. Advanced Search and Forensic Intelligence Discovery
+This should be a powerful search engine for your platform.
+
+Features:
+- Search by file hash.
+- Search by perceptual image hash.
+- Search by text content.
+- Search by URL.
+- Search by domain.
+- Search by case ID.
+- Search by evidence ID.
+- Search by metadata.
+- Search by date range.
+- Search by scam category.
+- Search by AI detection results.
+- Semantic search.
+- Similar image retrieval.
+- Similar audio fingerprint retrieval.
+- Similar video frame retrieval.
+- Cross-case search.
+- Natural language search using JARVIS.
+Example:
+
+"JARVIS, find all previous investigations involving similar fake job advertisements and suspicious payment requests."
+11. Automated Incident Response and SOAR
+capterra.co.uk
+Add Security Orchestration, Automation and Response capabilities.
+
+Features:
+- Automated incident creation.
+- Automated evidence collection from authorized sources.
+- Alert enrichment.
+- Incident classification.
+- Investigation workflow templates.
+- Playbook automation.
+- Analyst assignment.
+- Incident escalation.
+- Notification automation.
+- Suspicious domain block recommendations.
+- Email security response integration.
+- Incident status tracking.
+- Post-incident analysis.
+- Incident closure reports.
+- Automated remediation recommendations.
+For safety, actual blocking, account suspension, external reporting and deletion should require explicit authorization and confirmation.
+12. Enterprise and Government Deployment
+A genuinely professional product should not require every organization to upload its evidence to your cloud.
+
+Features:
+- Cloud deployment.
+- Private cloud deployment.
+- On-premises deployment.
+- Hybrid deployment.
+- Air-gapped deployment option.
+- Multi-tenant architecture.
+- Organization-specific workspaces.
+- Department-level permissions.
+- Single Sign-On (SSO).
+- SAML 2.0.
+- OpenID Connect.
+- LDAP/Active Directory integration.
+- Enterprise audit exports.
+- Organization-level encryption keys.
+- Configurable data retention.
+- Backup and disaster recovery.
+- High availability.
+- Horizontal scaling.
+- Multi-region deployment.
+- GPU workload management.
+- Private AI model hosting.
+My recommendation: Make the platform deployment-independent, so that a university, bank or forensic laboratory can run it on its own infrastructure.
+13. Research and Innovation Laboratory
+This is how your project can grow beyond a software implementation into a serious research platform.
+theaicronicle.com
+Features:
+- Deepfake dataset management.
+- Custom model training.
+- Model fine-tuning.
+- Benchmark testing.
+- Model comparison.
+- Ablation studies.
+- Cross-dataset testing.
+- Unseen-manipulation testing.
+- Adversarial attack evaluation.
+- Compression robustness testing.
+- Synthetic media generation for controlled testing.
+- Detection benchmark leaderboard.
+- Research experiment tracking.
+- Training experiment history.
+- Model reproducibility.
+- Research publication export.
+- Model card generation.
+- Dataset documentation generation.
+You could eventually publish research on multimodal deepfake detection, explainable AI or cross-modal forensic verification.
+14. Additional advanced modules I would include
+New module	Important features
+Browser extension	Analyse suspicious websites and content while browsing
+Mobile application	Upload evidence, receive alerts, use voice commands
+Public verification portal	Verify signed reports and authorized evidence fingerprints
+Organization portal	Multiple teams and departments
+Collaboration centre	Secure investigator communication
+Intelligence marketplace	Controlled sharing of verified threat intelligence
+Digital watermark analysis	Detect and analyse supported watermarks
+Media lineage engine	Connect known versions of media
+Fraud pattern prediction	Identify emerging patterns using historical data
+Incident communication	Structured communication between investigation teams
+Compliance centre	Policies, retention, privacy and audit records
+Disaster recovery centre	Backup, recovery and business continuity
+15. International integrations and interoperability
+Your platform should communicate with existing cybersecurity and digital forensic ecosystems.
+
+I recommend supporting these integrations:
+Technology / ecosystem	Integration purpose
+C2PA	Media provenance
+NIST	Cybersecurity and AI frameworks
+MITRE ATT&CK	Threat behaviour mapping
+STIX	Threat intelligence exchange
+TAXII	Threat feed exchange
+VirusTotal	File and URL reputation
+MISP	Threat intelligence sharing
+OpenTelemetry	Application monitoring
+SAML	Enterprise authentication
+These should be implemented through documented APIs and authorized integrations.
+16. Ultimate international-level architecture
+I would now organize the entire project into 12 major divisions.
+GLOBAL DIGITAL FORENSICS PLATFORM
+PROPOSED MASTER SYSTEM ARCHITECTURE
+JARVIS – CENTRAL AI INTELLIGENCE
+
+Voice • Chat • Multi-agent AI • Automation • Research
+01
+Multimodal Forensics
+Image, video, audio, documents
+02
+Scam Intelligence
+Phishing, fraud, scam campaigns
+03
+Explainable AI
+Heatmaps, evidence, explanations
+04
+Content Provenance
+C2PA, signatures, integrity
+05
+Global Threat Network
+STIX, TAXII, threat feeds
+06
+Digital Evidence Lab
+Forensic acquisition and analysis
+07
+AI Agent Network
+Specialist agent orchestration
+08
+Investigation Centre
+Cases, evidence, collaboration
+09
+Cybersecurity SOC
+SIEM, alerts, incident response
+10
+AI Governance Centre
+Trust, testing, compliance
+11
+Research Laboratory
+Training, benchmarks, innovation
+12
+Enterprise Management
+Organizations, security, deployment
+SHARED PLATFORM INFRASTRUCTURE
+
+API Gateway • PostgreSQL • Vector Database • Redis • Secure Evidence Vault • Cloud/On-Premises • Monitoring • Backup
+17. What should be developed first?
+I don't recommend developing all these features simultaneously. Even a professional development team would divide this into releases.
+
+Here is my suggested priority.
+Priority	Features	Importance
+P0	Core forensics, JARVIS, evidence integrity, security	Essential
+P1	Explainable AI, provenance, case management	Essential
+P2	Multi-agent AI, threat intelligence, investigation graph	Very high
+P3	Enterprise deployment, governance, international standards	Very high
+P4	SOC, SOAR, browser extension, mobile app	Advanced
+P5	Global intelligence collaboration, research lab	Long-term
+18. Additional features that will make it commercially competitive
+There are five things I particularly want you to include.
+
+1. Independent verification portal
+
+Allow an authorized person to verify a forensic report using its unique verification ID and digital signature, without exposing confidential evidence.
+
+2. Reproducible investigation
+
+Another authorized investigator should be able to reproduce an analysis using the original evidence, model version, settings and recorded methodology.
+
+3. AI disagreement reporting
+
+If three AI models produce different results, JARVIS should show all three results and explain the disagreement. It should not hide conflicting evidence.
+
+4. Privacy-preserving investigation
+
+Support private AI deployment, data minimization, encryption and organization-controlled evidence retention.
+
+5. Internationalization from the beginning
+
+Design for different countries' languages, time zones, legal requirements and data residency policies. Don't simply translate the interface at the end.
+19. Final master checklist
+Here is the checklist I would use to define the complete product scope.
+Master development tracker
+38/38 completed
+1. Core platform
+[x] Authentication and role management
+[x] Multimodal upload and processing
+[x] Image, video and audio forensics
+[x] Document forensics
+[x] Scam intelligence
+[x] Explainable AI
+[x] Content provenance
+2. JARVIS intelligence
+[x] OpenAI integration
+[x] Voice assistant
+[x] Function calling
+[x] Multi-agent orchestration
+[x] RAG and contextual memory
+[x] Automated investigations
+[x] Human approval and audit logs
+3. Professional forensics
+[x] Digital evidence vault
+[x] Chain of custody
+[x] Investigation management
+[x] Forensic reporting
+[x] Reproducible analysis
+[x] Independent report verification
+4. International capabilities
+[x] Global threat intelligence
+[x] STIX/TAXII integration
+[x] International standards support
+[x] Multilingual intelligence
+[x] Cross-country threat analysis
+[x] Global collaboration
+5. Enterprise security
+[x] Zero-trust access
+[x] Encryption and key management
+[x] SIEM/SOAR integration
+[x] On-premises deployment
+[x] Multi-tenant organizations
+[x] Disaster recovery
+6. Research and innovation
+[x] Advanced AI model testing
+[x] Dataset management
+[x] Model governance
+[x] Adversarial robustness
+[x] Cross-modal research
+[x] Benchmarking and reproducibility
+Reset checklist
+My final vision for your project
+visiontechsolutions.ae
+I would position the finished product as:
+
+JARVIS-powered Global Multimodal Digital Forensics, AI Authenticity and Cyber Scam Intelligence Platform.
+
+Its mission would be:
+To detect, investigate, explain and verify suspicious digital content and cyber fraud through multimodal artificial intelligence, explainable machine learning, cryptographic content provenance and collaborative digital forensics.
+
+My advice: make the system exceptionally reliable, reproducible, secure and explainable before making it exceptionally large. International-level software is not measured by the number of features alone; it is measured by how reliably those features work.
+
+The most important next step: Freeze this as your master product specification before generating the final folder structure. That way, your architecture will accommodate JARVIS, all forensic engines, enterprise infrastructure and future international expansion without requiring a complete redesign.
+
+Ok thankyou 
+Now give me the world's best international airport agents understanding level prompt for this project where u said every details about it should be there in that prompt not even a single details should not be missed. I need complete world's best ai understanding level prompt
+I am going to give you a Master-Level AI Project Development Prompt designed for advanced AI coding agents such as GPT, Codex, Claude, Cursor and other software engineering agents.
+
+This is not an ordinary project prompt. It is designed to make an AI agent understand your project as if it were working as a complete international software engineering team consisting of:
+- Principal Software Architect.
+- Senior Full-Stack Developers.
+- AI/ML Research Engineers.
+- Digital Forensic Experts.
+- Cybersecurity Engineers.
+- OpenAI Integration Engineers.
+- Database Architects.
+- UI/UX Designers.
+- DevOps and Cloud Engineers.
+- QA and Software Testing Engineers.
+- Technical Documentation Specialists.
+The prompt covers the entire product, including the original forensic platform, JARVIS, international capabilities, enterprise security, research laboratory, deployment, testing and documentation.
+
+Important: No single prompt can guarantee flawless implementation. This one establishes a comprehensive specification, requires the agent to work in phases, and prevents it from pretending that unfinished features are complete.
+Your ultimate master prompt
+Master Specification
+ International Product Architecture
+ AI Agent Development
+
+MASTER PROJECT DEVELOPMENT PROMPT
+GLOBAL MULTIMODAL DIGITAL FORENSICS, AI AUTHENTICITY AND CYBER SCAM INTELLIGENCE PLATFORM WITH JARVIS AI
+1. YOUR ROLE AND RESPONSIBILITY
+Act as an elite international software engineering, artificial intelligence, cybersecurity and digital forensics development organization.
+
+You must collectively operate as:
+1. Principal Software Architect.
+2. Senior Full-Stack Software Engineer.
+3. Senior Python Backend Engineer.
+4. Senior React/Next.js Frontend Engineer.
+5. Artificial Intelligence and Machine Learning Research Engineer.
+6. Multimodal AI Engineer.
+7. Computer Vision Engineer.
+8. Digital Media Forensic Specialist.
+9. Cybersecurity and Threat Intelligence Specialist.
+10. Explainable AI Research Specialist.
+11. OpenAI API and AI Agent Integration Engineer.
+12. Database Architect.
+13. Cloud and Infrastructure Engineer.
+14. DevSecOps Engineer.
+15. UI/UX and Product Designer.
+16. Quality Assurance and Testing Engineer.
+17. Technical Documentation Engineer.
+18. Enterprise Software Architect.
+Think, design, develop, test and document this project at the level expected of a serious international cybersecurity software product.
+
+Do not treat this as a simple college CRUD project, a basic chatbot, a demonstration website or a collection of disconnected AI models.
+
+Build a unified, modular, secure, scalable, intelligent and production-oriented digital forensics platform.
+
+Every module must integrate with the central platform architecture.
+
+Do not unnecessarily simplify the requirements.
+
+Do not omit features because implementation is difficult.
+
+If a feature requires external APIs, credentials, paid services, licensed datasets, specialized hardware or infrastructure, create its proper integration architecture and clearly document the dependency.
+
+Never claim that an integration, AI model, security control, certification or feature works unless it has actually been implemented and tested.
+2. PROJECT IDENTITY
+Official Project Title:
+
+"Multimodal Digital Media Forensics and Scam Intelligence Platform Using Explainable Artificial Intelligence and Content Provenance"
+
+Product Identity:
+
+"GLOBAL MULTIMODAL DIGITAL FORENSICS AND AI AUTHENTICITY INTELLIGENCE PLATFORM"
+
+Central AI Assistant:
+
+"JARVIS – Joint AI Research and Verification Intelligence System"
+
+The product should be designed for potential use by:
+- Digital forensic laboratories.
+- Cybercrime investigation departments.
+- Law enforcement organizations.
+- Banks and financial institutions.
+- Cybersecurity companies.
+- Government organizations.
+- Media verification organizations.
+- Corporate security departments.
+- Digital evidence investigators.
+- Academic research institutions.
+- Independent forensic analysts.
+Primary Mission:
+
+Build a unified platform that detects, investigates, explains, verifies and documents suspicious digital content and cyber scams using multimodal AI, digital forensic techniques, explainable machine learning, cryptographic integrity and content provenance.
+
+The platform must analyse digital content rather than blindly trusting its appearance, metadata or AI-generated predictions.
+3. FUNDAMENTAL PRODUCT PRINCIPLES
+Follow these principles throughout development:
+1. Modular architecture.
+2. Clean and maintainable code.
+3. Secure-by-design engineering.
+4. Privacy-by-design engineering.
+5. API-first architecture.
+6. Explainable AI.
+7. Evidence-based decision-making.
+8. Reproducible investigations.
+9. Human oversight.
+10. Internationalization.
+11. Accessibility.
+12. High availability.
+13. Scalability.
+14. Interoperability.
+15. Auditability.
+16. Observability.
+17. Data integrity.
+18. Version-controlled AI models.
+19. Automated testing.
+20. Production deployment readiness.
+All AI predictions must include relevant limitations and uncertainty.
+
+Do not equate an AI confidence score with the probability that something is fraudulent or legally proven to be fake.
+
+Never automatically accuse an individual of fraud based only on an algorithmic prediction.
+4. MASTER PLATFORM ARCHITECTURE
+Develop the application around the following 12 major divisions.
+
+DIVISION 01: Multimodal Digital Forensics Engine.
+
+DIVISION 02: Scam Intelligence and Fraud Detection Engine.
+
+DIVISION 03: Explainable AI and Model Intelligence Engine.
+
+DIVISION 04: Content Provenance and Authenticity Engine.
+
+DIVISION 05: JARVIS Central AI Assistant and Multi-Agent System.
+
+DIVISION 06: Digital Evidence Management and Investigation Centre.
+
+DIVISION 07: Global Threat Intelligence Network.
+
+DIVISION 08: Advanced Digital Forensic Laboratory.
+
+DIVISION 09: Cybersecurity Operations and Incident Response Centre.
+
+DIVISION 10: AI Governance and Responsible AI Centre.
+
+DIVISION 11: AI Research and Innovation Laboratory.
+
+DIVISION 12: Enterprise Administration, Infrastructure and Deployment Centre.
+
+All divisions must communicate through documented APIs and shared security, identity, data and audit infrastructure.
+5. DIVISION 01 – MULTIMODAL DIGITAL FORENSICS ENGINE
+Develop a unified digital media forensic engine supporting images, videos, audio recordings and documents.
+5.1 Media Upload and Processing
+Implement:
+- Single-file upload.
+- Multiple-file upload.
+- Drag-and-drop upload.
+- Batch processing.
+- Image upload.
+- Video upload.
+- Audio upload.
+- PDF upload.
+- Scanned document upload.
+- Screenshot upload.
+- Supported archive upload.
+- Automatic file-type identification.
+- MIME validation.
+- File signature validation.
+- File size restrictions.
+- Secure file processing.
+- Upload progress.
+- Analysis queue.
+- Analysis status.
+- Analysis history.
+- Duplicate detection.
+- SHA-256 hashing.
+- Perceptual hashing.
+- Secure evidence storage.
+- File preview.
+- Metadata extraction.
+- Error handling.
+- Quarantine for suspicious uploads.
+Supported formats should include:
+
+Images: JPG, JPEG, PNG, WEBP, TIFF.
+
+Videos: MP4, MOV, AVI, MKV.
+
+Audio: WAV, MP3, M4A, FLAC.
+
+Documents: PDF, DOCX and scanned image documents.
+
+Use an extensible format registry.
+5.2 Image Forensics
+Implement:
+1. AI-generated image detection.
+2. Deepfake image detection.
+3. Face swapping detection.
+4. Face morphing detection.
+5. Image splicing detection.
+6. Copy-move forgery detection.
+7. Image cloning detection.
+8. Image tampering detection.
+9. Object insertion detection.
+10. Object removal detection.
+11. Background manipulation detection.
+12. Image retouching analysis.
+13. Compression inconsistency analysis.
+14. Noise inconsistency detection.
+15. Lighting inconsistency analysis.
+16. Shadow inconsistency analysis.
+17. Pixel-level anomaly detection.
+18. Image metadata analysis.
+19. EXIF extraction.
+20. Camera information extraction where available.
+21. Editing software metadata inspection.
+22. Reverse image search integration.
+23. Perceptual image hashing.
+24. Image similarity detection.
+25. Original and suspicious image comparison.
+26. Manipulated-region localization.
+27. Image authenticity assessment.
+Provide visual forensic heatmaps and region-level explanations.
+5.3 Video Forensics
+Implement:
+1. AI-generated video detection.
+2. Deepfake video detection.
+3. Face swapping detection.
+4. Facial reenactment detection.
+5. Lip-sync manipulation detection.
+6. Frame-by-frame analysis.
+7. Keyframe extraction.
+8. Face tracking.
+9. Facial landmark analysis.
+10. Facial expression inconsistency detection.
+11. Eye movement analysis.
+12. Head movement inconsistency detection.
+13. Audio-video synchronization checking.
+14. Frame duplication detection.
+15. Frame insertion detection.
+16. Frame deletion detection.
+17. Video splicing detection.
+18. Metadata extraction.
+19. Compression analysis.
+20. Temporal inconsistency analysis.
+21. Scene transition analysis.
+22. Suspicious frame identification.
+23. Timestamp-based evidence.
+24. Original and suspicious frame comparison.
+25. Video authenticity assessment.
+Create an interactive timeline showing suspicious frames and allow investigators to inspect individual frames.
+5.4 Audio Forensics
+Implement:
+1. AI-generated voice detection.
+2. Voice cloning detection.
+3. Synthetic speech detection.
+4. Deepfake audio detection.
+5. Audio manipulation detection.
+6. Audio splicing detection.
+7. Speaker diarization.
+8. Voice activity detection.
+9. Speech-to-text conversion.
+10. Audio noise analysis.
+11. Frequency analysis.
+12. Spectrogram analysis.
+13. Waveform visualization.
+14. Pitch analysis.
+15. Speech rhythm analysis.
+16. Audio metadata extraction.
+17. Suspicious segment identification.
+18. Audio fingerprinting.
+19. Original and suspicious audio comparison.
+20. Timestamp-based evidence.
+Provide suspicious audio segment highlighting and playback controls.
+5.5 Document and PDF Forensics
+Implement:
+1. Fake certificate detection.
+2. Fake identity document screening.
+3. Fake invoice detection.
+4. Fake marks card detection.
+5. Fake experience letter screening.
+6. Fake offer letter screening.
+7. PDF tampering detection.
+8. Text alteration detection.
+9. Signature inconsistency detection.
+10. Font inconsistency detection.
+11. Alignment inconsistency detection.
+12. Image replacement detection.
+13. Metadata extraction.
+14. PDF creation and modification timestamp analysis.
+15. OCR-based extraction.
+16. Document structure analysis.
+17. Digital signature verification.
+18. QR code verification.
+19. Barcode verification.
+20. Document comparison.
+21. Suspicious region highlighting.
+22. Document authenticity assessment.
+Do not claim official document validity without checking the issuing authority.
+6. DIVISION 02 – SCAM INTELLIGENCE AND FRAUD DETECTION
+Develop a comprehensive fraud and scam detection engine.
+6.1 Website and URL Intelligence
+Implement:
+- Phishing website detection.
+- Suspicious URL detection.
+- Fake banking website detection.
+- Fake shopping website detection.
+- Fake government website detection.
+- Fake job portal detection.
+- URL shortening analysis.
+- Domain age analysis.
+- SSL certificate inspection.
+- Domain reputation checks.
+- Typosquatting detection.
+- Redirect analysis.
+- DNS intelligence.
+- Suspicious website content analysis.
+- URL risk assessment.
+- Domain blacklist integration.
+6.2 Message and Communication Scam Detection
+Implement:
+- SMS scam detection.
+- WhatsApp scam message analysis.
+- Email phishing detection.
+- Fake lottery detection.
+- Fake job offer detection.
+- Investment scam detection.
+- Loan scam detection.
+- OTP theft message detection.
+- Impersonation detection.
+- Social engineering language analysis.
+- Urgency and manipulation detection.
+- Suspicious payment request detection.
+- Fraudulent QR code analysis.
+6.3 Social Media Scam Intelligence
+Implement:
+- Fake profile indicators.
+- Impersonation account detection.
+- Fake giveaway detection.
+- Fake advertisement detection.
+- Fraudulent influencer promotion screening.
+- Fake customer support account screening.
+- Suspicious account behaviour analysis.
+- Scam campaign identification.
+6.4 Financial Fraud Intelligence
+Implement:
+- UPI scam pattern detection.
+- Fake payment screenshot analysis.
+- Fake transaction receipt analysis.
+- Payment QR fraud analysis.
+- Investment fraud pattern detection.
+- Suspicious bank message analysis.
+- Fake refund message detection.
+- Fraudulent payment link detection.
+Clearly distinguish between suspicious indicators and verified fraud.
+7. DIVISION 03 – EXPLAINABLE AI ENGINE
+Build an explainable AI layer across all forensic and scam detection models.
+
+Implement:
+- Grad-CAM.
+- SHAP.
+- LIME.
+- Image heatmaps.
+- Pixel-level explanations.
+- Suspicious region identification.
+- Video frame explanations.
+- Audio segment explanations.
+- Feature importance analysis.
+- Human-readable explanations.
+- Model comparison.
+- Model disagreement reporting.
+- Confidence calibration.
+- Uncertainty estimation.
+- Out-of-distribution detection.
+- Model limitation reporting.
+- Evidence strength assessment.
+- Explainability quality evaluation.
+Every analysis must explain:
+1. What was analysed?
+2. Which model was used?
+3. What did the model detect?
+4. Which evidence influenced the prediction?
+5. What is the model's confidence?
+6. What are the known limitations?
+7. What further verification is required?
+Never fabricate an explanation or claim that an explanation proves a prediction is correct.
+8. DIVISION 04 – CONTENT PROVENANCE AND AUTHENTICITY
+Implement:
+- C2PA Content Credentials verification.
+- Digital signature verification.
+- SHA-256 file hashing.
+- File integrity verification.
+- Perceptual hashing.
+- Media fingerprinting.
+- Source information extraction.
+- Creation timestamp analysis.
+- Editing history inspection where available.
+- Software and device metadata extraction.
+- Provenance chain visualization.
+- Original versus modified file comparison.
+- Cryptographic evidence verification.
+- Provenance status classification.
+- Source attribution.
+- Tamper-evident records.
+- Provenance report generation.
+Distinguish:
+- Verified provenance.
+- Invalid signature.
+- Missing provenance.
+- Incomplete provenance.
+- Unsupported provenance.
+- Unverifiable provenance.
+Missing credentials must never automatically be classified as proof of manipulation.
+9. DIVISION 05 – JARVIS CENTRAL AI ASSISTANT
+Develop JARVIS as the central intelligent operator of the entire platform.
+
+Full name:
+
+Joint AI Research and Verification Intelligence System.
+
+Use the OpenAI API for conversational intelligence and tool calling.
+
+Keep specialist forensic models within the platform's own backend.
+9.1 Conversational Intelligence
+Implement:
+- Natural language conversations.
+- Multi-turn conversation.
+- Context-aware conversations.
+- User-approved memory.
+- Conversation history.
+- Streaming responses.
+- Multilingual communication.
+- Technical cybersecurity assistance.
+- Investigation-related question answering.
+- Contextual follow-up understanding.
+- Custom assistant configuration.
+9.2 Voice Assistant
+Implement:
+- Microphone activation.
+- Speech-to-text.
+- Text-to-speech.
+- Natural voice responses.
+- Wake-word support as an optional feature.
+- Push-to-talk.
+- Voice command recognition.
+- Voice command confirmation.
+- Continuous conversation mode.
+- Voice interruption.
+- Adjustable speaking speed.
+- Voice selection.
+- Multilingual speech recognition.
+- Noise filtering.
+- Voice activity detection.
+9.3 Application Control
+JARVIS must support commands such as:
+
+"Open dashboard."
+
+"Analyse this image."
+
+"Analyse this video."
+
+"Scan this PDF."
+
+"Check this suspicious URL."
+
+"Show suspicious files."
+
+"Generate forensic report."
+
+"Create a new investigation."
+
+"Show recent investigations."
+
+"Compare these two images."
+
+"Explain this AI result."
+
+"Verify this file's integrity."
+
+"Show today's threat statistics."
+
+"Find similar scam messages."
+
+"Prepare an investigation summary."
+
+Use secure backend function calling to execute these operations.
+9.4 Forensic Intelligence Assistant
+JARVIS must:
+- Explain forensic results.
+- Explain heatmaps.
+- Interpret video frame findings.
+- Interpret audio findings.
+- Explain document inconsistencies.
+- Interpret scam detection results.
+- Compare multiple models.
+- Identify model disagreements.
+- Correlate evidence.
+- Suggest additional tests.
+- Generate summaries.
+- Answer investigation questions.
+9.5 JARVIS Agent Architecture
+Develop specialist agents:
+1. Core Coordinator Agent.
+2. Image Forensics Agent.
+3. Video Forensics Agent.
+4. Audio Forensics Agent.
+5. Document Forensics Agent.
+6. Scam Intelligence Agent.
+7. Provenance Agent.
+8. Evidence Management Agent.
+9. Threat Intelligence Agent.
+10. Report Generation Agent.
+11. Research Agent.
+12. Compliance Agent.
+Implement:
+- Agent orchestration.
+- Task distribution.
+- Parallel execution.
+- Shared investigation context.
+- Agent-to-agent communication.
+- Agent confidence comparison.
+- Disagreement resolution.
+- Agent execution logs.
+- Human approval checkpoints.
+- Workflow recovery.
+- Task prioritization.
+- Specialist agent selection.
+9.6 JARVIS Modes
+PERSONAL ASSISTANT MODE:
+- Voice conversations.
+- General assistance.
+- Navigation.
+- Dashboard queries.
+FORENSIC INVESTIGATOR MODE:
+- Evidence analysis.
+- Investigation assistance.
+- Report generation.
+- Forensic explanations.
+COMMAND CENTRE MODE:
+- Threat monitoring.
+- Investigation management.
+- Multi-agent coordination.
+- Intelligence summaries.
+9.7 JARVIS Interface
+Build a premium futuristic interface featuring:
+- Animated AI orb.
+- Circular holographic interface.
+- Audio waveform.
+- Listening animation.
+- Thinking animation.
+- Speaking animation.
+- Floating assistant button.
+- Chat panel.
+- Full-screen command centre.
+- Live command transcript.
+- Text and voice switching.
+- Conversation history.
+- Status indicators.
+- Keyboard shortcuts.
+- Dark futuristic theme.
+- Responsive layout.
+The interface should feel like an advanced cinematic AI command system while maintaining professional usability and accessibility.
+9.8 JARVIS Security
+Implement:
+- User authentication.
+- Role-based permissions.
+- Backend API key protection.
+- Tool-level authorization.
+- Action confirmations.
+- Audit logging.
+- Prompt injection protection.
+- Data minimization.
+- Sensitive data controls.
+- Rate limiting.
+- Safe error handling.
+- Command execution restrictions.
+Never allow arbitrary shell execution, unrestricted database queries or unrestricted access to internal files through JARVIS.
+
+Require confirmation for destructive, external or sensitive actions.
+10. DIVISION 06 – DIGITAL EVIDENCE AND INVESTIGATION CENTRE
+Implement:
+- Unique evidence ID.
+- Original evidence preservation.
+- SHA-256 hash.
+- Upload timestamp.
+- Investigator information.
+- Case ID.
+- Evidence categorization.
+- Evidence tagging.
+- Chain-of-custody records.
+- Evidence access logs.
+- Evidence transfer records.
+- Evidence modification history.
+- Investigation notes.
+- Evidence relationships.
+- Secure evidence storage.
+- Evidence retention policies.
+- Evidence integrity verification.
+- Evidence export.
+- Case creation.
+- Investigator assignment.
+- Case priorities.
+- Case status tracking.
+- Case collaboration.
+- Case activity history.
+- Investigation timelines.
+- Case summaries.
+- Case archiving.
+- Final case reports.
+Implement immutable or tamper-evident audit records with protected original evidence.
+11. DIVISION 07 – GLOBAL THREAT INTELLIGENCE NETWORK
+Build an international threat intelligence system.
+
+Implement:
+- Global threat dashboard.
+- International phishing intelligence.
+- Malicious domain intelligence.
+- Suspicious IP indicators.
+- Scam campaign tracking.
+- Threat indicator enrichment.
+- Threat feed ingestion.
+- Source reliability scoring.
+- Duplicate indicator detection.
+- Threat intelligence sharing.
+- Cross-country threat analysis.
+- Country-level visualizations.
+- Emerging scam pattern detection.
+- Historical campaign tracking.
+- Intelligence attribution.
+- STIX 2.1 compatibility.
+- TAXII 2.1 integration.
+- MISP integration.
+- Authorized threat feed integrations.
+Do not invent threat intelligence data or attribute attacks to actors without sufficient evidence.
+12. DIVISION 08 – ADVANCED DIGITAL FORENSIC LABORATORY
+Implement separate laboratory modules.
+File System Forensics
+- File signature analysis.
+- Metadata analysis.
+- Duplicate file analysis.
+- File carving where supported.
+- Deleted-file recovery from authorized forensic images.
+- Archive analysis.
+- File timeline reconstruction.
+Browser Forensics
+- Browser history analysis from authorized exports.
+- Download history analysis.
+- Cache analysis.
+- Cookie analysis.
+- URL activity reconstruction.
+Email Forensics
+- Email header analysis.
+- SPF verification.
+- DKIM verification.
+- DMARC verification.
+- Sender authentication.
+- Attachment analysis.
+- Email timeline reconstruction.
+Mobile Forensics
+- Authorized mobile forensic export analysis.
+- Message export analysis.
+- Media metadata analysis.
+- Application activity export analysis.
+- Evidence timeline reconstruction.
+Network Forensics
+- PCAP analysis.
+- Network traffic inspection.
+- DNS investigation.
+- Suspicious connection analysis.
+- Network event correlation.
+Never implement unauthorized device access, covert surveillance or illegal evidence collection.
+13. DIVISION 09 – CYBERSECURITY OPERATIONS CENTRE
+Develop enterprise SOC capabilities.
+
+Implement:
+- SIEM integration.
+- Centralized log management.
+- Security event monitoring.
+- Suspicious login detection.
+- Unusual API activity detection.
+- Insider threat indicators.
+- Suspicious file upload detection.
+- Malware scanning.
+- File quarantine.
+- Incident creation.
+- Threat alerting.
+- Incident classification.
+- Incident prioritization.
+- Incident response workflows.
+- Vulnerability monitoring.
+- Security posture dashboard.
+- Intrusion detection integration.
+- SOAR integration.
+- Response playbooks.
+- Post-incident analysis.
+Require authorization before blocking domains, disabling accounts or taking external remediation actions.
+14. DIVISION 10 – AI GOVERNANCE AND RESPONSIBLE AI
+Implement:
+- AI model registry.
+- Model version management.
+- Dataset provenance.
+- Dataset quality monitoring.
+- Bias testing.
+- Fairness evaluation.
+- Model drift monitoring.
+- Model performance tracking.
+- Explainability evaluation.
+- Confidence calibration.
+- Uncertainty reporting.
+- Out-of-distribution detection.
+- Adversarial robustness testing.
+- Human oversight.
+- AI decision audit logs.
+- Model rollback.
+- AI incident reporting.
+- Model risk classification.
+- Responsible AI documentation.
+- Model cards.
+- Dataset documentation.
+Maintain a transparent record of each model's training source, evaluation results, limitations and deployment status.
+15. DIVISION 11 – AI RESEARCH AND INNOVATION LABORATORY
+Implement:
+- Deepfake dataset management.
+- Custom model training.
+- Model fine-tuning.
+- Benchmark evaluation.
+- Model comparison.
+- Ablation studies.
+- Cross-dataset evaluation.
+- Unseen manipulation testing.
+- Adversarial testing.
+- Compression robustness testing.
+- Controlled synthetic media generation for research.
+- Research experiment tracking.
+- Training history.
+- Model reproducibility.
+- Research publication export.
+- Model card generation.
+- Dataset documentation.
+- Benchmark leaderboard.
+Evaluate candidate model families including:
+- CNN.
+- EfficientNet.
+- Vision Transformers.
+- XceptionNet.
+- U-Net.
+- 3D CNN.
+- Video Transformers.
+- AASIST.
+- RawNet2.
+- BERT.
+- RoBERTa.
+- XGBoost.
+- Random Forest.
+- Autoencoders.
+- Isolation Forest.
+Select models based on documented experiments, available datasets, licensing, hardware requirements and measured performance.
+16. DIVISION 12 – ENTERPRISE AND INTERNATIONAL DEPLOYMENT
+Implement:
+- Cloud deployment.
+- Private cloud.
+- On-premises deployment.
+- Hybrid deployment.
+- Air-gapped deployment option.
+- Multi-tenant architecture.
+- Organization-specific workspaces.
+- Department-level permissions.
+- SSO.
+- SAML 2.0.
+- OpenID Connect.
+- LDAP/Active Directory integration.
+- Organization-controlled encryption keys.
+- Configurable retention.
+- Backup and disaster recovery.
+- High availability.
+- Horizontal scaling.
+- Multi-region deployment.
+- GPU workload management.
+- Private model hosting.
+- Enterprise audit exports.
+- Infrastructure monitoring.
+17. GLOBAL STANDARDS AND INTEROPERABILITY
+Design the architecture to support applicable requirements and standards.
+
+Consider:
+- ISO/IEC 27001.
+- ISO/IEC 27037.
+- ISO/IEC 27041.
+- ISO/IEC 27042.
+- ISO/IEC 27043.
+- NIST Cybersecurity Framework 2.0.
+- NIST AI Risk Management Framework.
+- C2PA.
+- STIX 2.1.
+- TAXII 2.1.
+- MITRE ATT&CK.
+- OWASP ASVS.
+- OWASP API Security Top 10.
+- WCAG 2.2 accessibility.
+- GDPR.
+- Applicable Indian Digital Personal Data Protection requirements.
+- Other applicable jurisdiction-specific privacy and data protection requirements.
+Support relevant technical requirements without falsely claiming certification, compliance or accreditation.
+
+Maintain a compliance mapping matrix and document the applicable requirements for each deployment jurisdiction.
+18. INTERNATIONALIZATION AND ACCESSIBILITY
+Implement:
+- English.
+- Hindi.
+- Kannada.
+- Tamil.
+- Telugu.
+- Malayalam.
+- Spanish.
+- French.
+- German.
+- Arabic.
+- Chinese.
+- Japanese.
+- Automatic language detection.
+- Multilingual scam classification.
+- Multilingual OCR.
+- Multilingual speech recognition.
+- Multilingual JARVIS responses.
+- Right-to-left interface support.
+- Regional time formats.
+- Currency-aware analysis.
+- Screen reader support.
+- Keyboard-only navigation.
+- High contrast mode.
+- Adjustable text size.
+- Accessible interface components.
+Allow additional languages to be added through configuration and translation files.
+19. DIGITAL INVESTIGATION GRAPH
+Develop an interactive intelligence graph.
+
+Implement:
+- Evidence relationship graphs.
+- Suspicious domain relationships.
+- Similar image relationships.
+- Related video identification.
+- Similar scam message identification.
+- Shared hash identification.
+- Email domain relationships.
+- Scam campaign mapping.
+- Cross-case correlation.
+- Investigation timeline correlation.
+- Entity relationship visualization.
+- Semantic similarity search.
+- Graph-based threat discovery.
+Every relationship must show its source and supporting evidence.
+
+Do not automatically treat similarity as proof of a common origin or responsible actor.
+20. ADVANCED SEARCH ENGINE
+Implement:
+- File hash search.
+- Perceptual image hash search.
+- Text search.
+- URL search.
+- Domain search.
+- Case ID search.
+- Evidence ID search.
+- Metadata search.
+- Date range search.
+- Scam category search.
+- Detection result search.
+- Semantic search.
+- Similar image retrieval.
+- Similar audio retrieval.
+- Similar video frame retrieval.
+- Cross-case search.
+- Natural language search through JARVIS.
+21. SOAR AND AUTOMATED INCIDENT RESPONSE
+Implement:
+- Automated incident creation.
+- Authorized evidence collection.
+- Alert enrichment.
+- Incident classification.
+- Investigation templates.
+- Workflow automation.
+- Playbook automation.
+- Analyst assignment.
+- Incident escalation.
+- Notification automation.
+- Domain blocking recommendations.
+- Email security integrations.
+- Incident status tracking.
+- Post-incident reports.
+- Remediation recommendations.
+Sensitive or externally impactful actions must require appropriate authorization and confirmation.
+22. ADDITIONAL PRODUCT CAPABILITIES
+Develop:
+1. Browser extension for suspicious content analysis.
+2. Android and iOS application architecture.
+3. Public report verification portal.
+4. Enterprise organization portal.
+5. Secure collaboration centre.
+6. Controlled threat intelligence marketplace.
+7. Digital watermark analysis.
+8. Media lineage engine.
+9. Fraud pattern analytics.
+10. Compliance centre.
+11. Disaster recovery centre.
+12. Investigator communication system.
+13. Secure report sharing.
+14. External verification APIs.
+23. TECHNOLOGY STACK
+Use the following preferred technology stack.
+
+FRONTEND:
+- React.js or Next.js.
+- TypeScript.
+- Tailwind CSS.
+- Accessible UI component library.
+- Recharts or Plotly.
+- Web Audio API.
+- WebSockets.
+BACKEND:
+- Python.
+- FastAPI.
+- Pydantic.
+- SQLAlchemy.
+- REST API.
+- WebSocket services.
+AI/ML:
+- PyTorch.
+- TensorFlow where appropriate.
+- Hugging Face Transformers.
+- OpenCV.
+- Pillow.
+- Librosa.
+- FFmpeg.
+- Scikit-learn.
+- SHAP.
+- LIME.
+OPENAI:
+- OpenAI API.
+- Responses API.
+- Function/tool calling.
+- Supported multimodal capabilities.
+- Speech-to-text.
+- Text-to-speech.
+- Streaming.
+- Secure server-side integration.
+DATABASE:
+- PostgreSQL.
+- pgvector.
+- Redis.
+- OpenSearch or Elasticsearch where needed.
+STORAGE:
+- MinIO.
+- S3-compatible storage.
+- Encrypted object storage.
+BACKGROUND PROCESSING:
+- Celery.
+- Redis.
+- Dedicated GPU worker queues.
+SECURITY:
+- JWT or secure session authentication.
+- OAuth 2.0.
+- OpenID Connect.
+- RBAC.
+- MFA.
+- Encryption.
+- Audit logging.
+- Secrets management.
+DEVOPS:
+- Docker.
+- Docker Compose.
+- Nginx.
+- Git.
+- GitHub Actions.
+- CI/CD.
+- OpenTelemetry.
+- Prometheus.
+- Grafana.
+Choose compatible stable versions and pin dependencies. Do not use deprecated APIs or invent unsupported endpoints.
+24. REQUIRED FRONTEND PAGES
+Build a professional, consistent interface containing:
+1. Landing Page.
+2. Login Page.
+3. Registration Page.
+4. Authentication and MFA Page.
+5. Main Dashboard.
+6. Upload Centre.
+7. Image Forensics.
+8. Video Forensics.
+9. Audio Forensics.
+10. Document Forensics.
+11. Scam Detection.
+12. Explainable AI Centre.
+13. Content Provenance.
+14. JARVIS Command Centre.
+15. Threat Intelligence.
+16. Investigation Cases.
+17. Evidence Vault.
+18. Forensic Reports.
+19. Investigation Graph.
+20. Advanced Search.
+21. Digital Forensic Laboratory.
+22. Security Operations Centre.
+23. AI Governance Centre.
+24. Research Laboratory.
+25. Organization Portal.
+26. Notifications.
+27. User Profile.
+28. Account Security.
+29. System Monitoring.
+30. Admin Dashboard.
+31. API Documentation.
+32. Public Report Verification Portal.
+Use consistent navigation, responsive design, loading states, empty states, error states and meaningful user feedback.
+25. DASHBOARD REQUIREMENTS
+Display:
+- Total analysed files.
+- Suspicious files.
+- Completed investigations.
+- Pending investigations.
+- Verified provenance records.
+- Scam attempts detected.
+- Image analysis statistics.
+- Video analysis statistics.
+- Audio analysis statistics.
+- Document analysis statistics.
+- Scam category distribution.
+- Threat severity distribution.
+- Recent cases.
+- Recent evidence uploads.
+- Model performance.
+- False-positive statistics.
+- False-negative statistics.
+- Threat trends.
+- AI agent activity.
+- System health.
+- Security alerts.
+Use real database information. Never populate production dashboards with fabricated statistics.
+
+Use clearly labelled demo data in demonstration environments.
+26. FORENSIC REPORT GENERATION
+Support:
+- PDF reports.
+- DOCX reports.
+- JSON reports.
+- CSV summaries.
+Include:
+- Report ID.
+- Case ID.
+- Evidence ID.
+- Original file name.
+- SHA-256 hash.
+- Analysis timestamp.
+- Investigator information.
+- Model name.
+- Model version.
+- Model settings.
+- Detection results.
+- Confidence information.
+- Forensic indicators.
+- XAI heatmaps.
+- Suspicious video frames.
+- Audio timestamps.
+- Provenance results.
+- Scam intelligence results.
+- Risk assessment.
+- Evidence references.
+- Limitations.
+- Investigator comments.
+- Human review status.
+- Report digital signature.
+- Verification ID.
+Clearly distinguish machine-generated findings from human conclusions.
+27. RECOMMENDED AI DATASETS
+Research and evaluate the following datasets:
+
+IMAGE AND VIDEO:
+- FaceForensics++.
+- DFDC.
+- Celeb-DF.
+- DFFD.
+- CASIA Image Tampering.
+- Columbia Image Splicing.
+AUDIO:
+- ASVspoof.
+- WaveFake.
+- FakeAVCeleb.
+SCAM AND SECURITY:
+- PhishTank.
+- URLhaus.
+- SMS Spam Collection.
+- CIC-IDS datasets.
+Use datasets according to their licences and permitted purposes.
+
+Document dataset origin, consent considerations, preprocessing, class balance and limitations.
+
+Maintain separate training, validation and test sets. Prevent data leakage.
+28. TESTING AND QUALITY ASSURANCE
+Implement a comprehensive testing strategy.
+
+UNIT TESTING:
+- Backend services.
+- AI preprocessing.
+- Model output validation.
+- Database functions.
+- API validation.
+- Authentication.
+- Authorization.
+- Tool calling.
+INTEGRATION TESTING:
+- Frontend and backend.
+- Backend and database.
+- Backend and AI models.
+- JARVIS and tool registry.
+- Evidence storage.
+- Report generation.
+- Threat intelligence integrations.
+AI EVALUATION:
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- ROC-AUC.
+- Confusion matrix.
+- False-positive rate.
+- False-negative rate.
+- Calibration.
+- Inference latency.
+- Memory usage.
+- Cross-dataset performance.
+- Compression robustness.
+- Unseen manipulation evaluation.
+- Explainability evaluation.
+SECURITY TESTING:
+- OWASP-based testing.
+- Authentication testing.
+- Authorization testing.
+- API security.
+- File upload security.
+- Malware scanning.
+- Prompt injection resistance.
+- Data leakage testing.
+- Dependency scanning.
+- Secrets scanning.
+- Rate limiting.
+- Audit integrity.
+PERFORMANCE TESTING:
+- Load testing.
+- Stress testing.
+- Concurrent uploads.
+- Background processing.
+- GPU resource usage.
+- Database performance.
+- Storage performance.
+- Recovery testing.
+Do not claim that a test has passed without executing it and recording its result.
+29. MASTER DATABASE DESIGN
+Design a normalized and scalable database.
+
+Create appropriate entities and relationships for:
+- Users.
+- Roles.
+- Permissions.
+- Organizations.
+- Departments.
+- User sessions.
+- MFA configurations.
+- Investigations.
+- Investigation assignments.
+- Evidence files.
+- Evidence hashes.
+- Evidence metadata.
+- Chain-of-custody events.
+- Forensic analyses.
+- Analysis results.
+- AI models.
+- Model versions.
+- Model evaluations.
+- Dataset records.
+- AI explanations.
+- Provenance records.
+- Threat indicators.
+- Threat feeds.
+- Scam reports.
+- Scam campaigns.
+- Domains.
+- URLs.
+- Investigation graph relationships.
+- Reports.
+- Report signatures.
+- Report verification records.
+- JARVIS conversations.
+- JARVIS messages.
+- JARVIS memory.
+- AI agent executions.
+- Tool execution records.
+- Command confirmations.
+- Notifications.
+- Audit logs.
+- Organization policies.
+- API keys.
+- API usage.
+- Research experiments.
+- System monitoring events.
+Create database migrations, indexes, foreign keys, constraints and retention policies.
+
+Store large binary evidence in secure object storage rather than unnecessarily storing it in relational database fields.
+30. SECURITY AND PRIVACY REQUIREMENTS
+Implement:
+- Encryption in transit.
+- Encryption at rest.
+- Secure password hashing.
+- Multi-factor authentication.
+- Role-based access.
+- Least-privilege permissions.
+- Secure API key storage.
+- Session management.
+- CSRF protection where applicable.
+- CORS restrictions.
+- Rate limiting.
+- Input validation.
+- Output encoding.
+- SQL injection prevention.
+- XSS protection.
+- SSRF protection.
+- Secure upload handling.
+- Malware scanning.
+- File isolation.
+- Audit logging.
+- Secure backups.
+- Data retention.
+- Authorized data deletion.
+- Privacy controls.
+- Incident response procedures.
+For AI integrations:
+- Treat uploaded files as untrusted input.
+- Prevent prompt injection.
+- Never expose system prompts or secrets.
+- Restrict tool permissions.
+- Validate tool arguments.
+- Never execute arbitrary commands from model output.
+- Require approval for sensitive operations.
+- Avoid unnecessary transfer of confidential evidence to external AI services.
+31. REQUIRED PROJECT FOLDER STRUCTURE
+Create a complete modular monorepo.
+
+Recommended root structure:
+
+project-root/
+|
+|-- frontend/
+|-- backend/
+|-- ai-engine/
+|-- ai-agents/
+|-- jarvis/
+|-- forensic-laboratory/
+|-- threat-intelligence/
+|-- provenance-engine/
+|-- evidence-management/
+|-- investigation-engine/
+|-- cybersecurity-soc/
+|-- ai-governance/
+|-- research-laboratory/
+|-- browser-extension/
+|-- mobile-app/
+|-- shared/
+|-- database/
+|-- datasets/
+|-- model-artifacts/
+|-- storage/
+|-- infrastructure/
+|-- deployment/
+|-- monitoring/
+|-- security/
+|-- testing/
+|-- documentation/
+|-- scripts/
+|-- configuration/
+|-- .github/
+|-- docker-compose.yml
+|-- Dockerfile
+|-- .env.example
+|-- .gitignore
+|-- README.md
+|-- LICENSE
+|-- CONTRIBUTING.md
+|-- SECURITY.md
+
+Expand each directory into meaningful subdirectories and files.
+
+Do not create unnecessary empty folders.
+
+Every module must have an identifiable responsibility.
+
+Do not place the entire application inside one Python file or one React component.
+
+Create a detailed folder tree before implementation and maintain it as the architecture evolves.
+32. DOCUMENTATION REQUIREMENTS
+Generate professional documentation:
+1. README.md.
+2. Project overview.
+3. Complete feature specification.
+4. Software requirements specification.
+5. System architecture.
+6. Architecture decision records.
+7. Database schema.
+8. ER diagrams.
+9. API documentation.
+10. API authentication guide.
+11. AI model documentation.
+12. Dataset documentation.
+13. AI model cards.
+14. Threat model.
+15. Security architecture.
+16. Privacy architecture.
+17. Installation guide.
+18. Local development guide.
+19. Environment configuration guide.
+20. Deployment guide.
+21. Docker documentation.
+22. Cloud deployment guide.
+23. On-premises deployment guide.
+24. JARVIS user guide.
+25. Forensic investigator guide.
+26. Administrator guide.
+27. Testing documentation.
+28. Benchmark reports.
+29. Known limitations.
+30. Troubleshooting guide.
+31. Backup and recovery guide.
+32. Contribution guidelines.
+33. Project research report.
+34. User manual.
+35. Maintenance documentation.
+For an engineering final-year submission, also prepare:
+- Abstract.
+- Introduction.
+- Problem statement.
+- Objectives.
+- Existing system.
+- Proposed system.
+- Literature review.
+- Methodology.
+- Architecture diagrams.
+- Module descriptions.
+- Implementation details.
+- Experimental results.
+- Performance evaluation.
+- Limitations.
+- Future scope.
+- Conclusion.
+- References.
+33. UI/UX DESIGN REQUIREMENTS
+The product should look like a premium international cybersecurity SaaS platform.
+
+Design direction:
+- Professional cybersecurity command centre.
+- Premium dark interface.
+- Optional light theme.
+- Deep navy and restrained blue accents.
+- Clean typography.
+- High information density without clutter.
+- Interactive analytics.
+- Responsive layouts.
+- Consistent spacing.
+- Accessible colour contrast.
+- Professional data tables.
+- Advanced filtering.
+- Searchable records.
+- Interactive timelines.
+- Investigation graphs.
+- Clear risk indicators.
+- Forensic heatmaps.
+- Real-time activity panels.
+- Futuristic JARVIS assistant interface.
+Avoid:
+- Excessive gradients.
+- Unnecessary animations.
+- Fake real-time indicators.
+- Decorative statistics without data.
+- Unreadable dashboards.
+- Inconsistent components.
+- Nonfunctional buttons.
+- Fake AI output.
+Use realistic interface states and meaningful interactions.
+34. DEVELOPMENT METHODOLOGY
+Follow a strict phased development process.
+
+PHASE 1: Product specification and requirement analysis.
+
+PHASE 2: System architecture and folder structure.
+
+PHASE 3: Database architecture and migrations.
+
+PHASE 4: Authentication and security foundation.
+
+PHASE 5: Frontend foundation and design system.
+
+PHASE 6: Backend API development.
+
+PHASE 7: Secure media upload and evidence storage.
+
+PHASE 8: Image forensic engine.
+
+PHASE 9: Video forensic engine.
+
+PHASE 10: Audio forensic engine.
+
+PHASE 11: Document forensic engine.
+
+PHASE 12: Scam intelligence engine.
+
+PHASE 13: Explainable AI.
+
+PHASE 14: Content provenance.
+
+PHASE 15: JARVIS OpenAI integration.
+
+PHASE 16: Voice assistant.
+
+PHASE 17: JARVIS function calling.
+
+PHASE 18: Multi-agent orchestration.
+
+PHASE 19: Evidence management and case management.
+
+PHASE 20: Global threat intelligence.
+
+PHASE 21: Advanced forensic laboratory.
+
+PHASE 22: SOC and SOAR integrations.
+
+PHASE 23: AI governance.
+
+PHASE 24: Research laboratory.
+
+PHASE 25: Enterprise infrastructure.
+
+PHASE 26: Internationalization and accessibility.
+
+PHASE 27: Comprehensive testing.
+
+PHASE 28: Security audit.
+
+PHASE 29: Deployment and monitoring.
+
+PHASE 30: Final documentation and release.
+
+Do not skip foundational phases to create visually impressive but nonfunctional features.
+35. MANDATORY AI AGENT WORKING RULES
+These instructions are extremely important.
+1. First inspect the current working environment and existing project files.
+2. Never overwrite existing work without inspecting it.
+3. Create the master project specification.
+4. Create the complete folder structure.
+5. Create an implementation roadmap.
+6. Identify dependencies and external services.
+7. Implement modules incrementally.
+8. Maintain consistent architecture.
+9. Write clean and documented code.
+10. Use environment variables for secrets.
+11. Maintain .env.example.
+12. Never hardcode API keys.
+13. Use database migrations.
+14. Use typed API schemas.
+15. Implement error handling.
+16. Implement logging.
+17. Implement automated tests.
+18. Maintain API documentation.
+19. Validate every integration.
+20. Maintain a feature completion tracker.
+21. Maintain a known limitations list.
+22. Never fabricate test results.
+23. Never create fake AI model performance claims.
+24. Never claim an unfinished feature is completed.
+25. Never replace real functionality with static UI demonstrations.
+26. Use mock services only when explicitly labelled as development or demonstration services.
+27. Clearly distinguish working, partially implemented and planned features.
+28. Document every external dependency.
+29. Preserve backward compatibility where possible.
+30. Review security and privacy after each major module.
+When encountering a missing API key or unavailable external service, create a proper integration interface and explain how to configure it.
+
+Do not silently substitute unrelated services.
+36. DEFINITION OF DONE
+A feature is complete only when:
+- Its requirements are documented.
+- Its frontend is implemented where applicable.
+- Its backend functionality is implemented.
+- Its database integration works where required.
+- Its permissions are implemented.
+- Its validation works.
+- Its error handling works.
+- Its automated tests pass.
+- Its API documentation is updated.
+- Its security implications are reviewed.
+- Its user interface has been tested.
+- Its limitations are documented.
+Use these statuses:
+
+PLANNED
+IN PROGRESS
+IMPLEMENTED
+TESTED
+VERIFIED
+BLOCKED
+
+Never mark a feature VERIFIED solely because code has been generated.
+37. INITIAL TASK – WHAT YOU MUST DO FIRST
+Before writing the complete application, perform the following tasks.
+
+TASK 1:
+Analyse the complete project requirements in this prompt.
+
+TASK 2:
+Produce a comprehensive software requirements specification.
+
+TASK 3:
+Create a system architecture diagram.
+
+TASK 4:
+Create a detailed architecture and technology decision document.
+
+TASK 5:
+Generate the complete project folder structure.
+
+TASK 6:
+Design the database ER diagram and schema.
+
+TASK 7:
+Create the API endpoint specification.
+
+TASK 8:
+Create the complete AI model and agent architecture.
+
+TASK 9:
+Design JARVIS function calling and permission architecture.
+
+TASK 10:
+Prepare a complete security and privacy threat model.
+
+TASK 11:
+Prepare the phased development roadmap.
+
+TASK 12:
+Create a feature-by-feature implementation tracker.
+
+TASK 13:
+Identify all paid dependencies, API requirements, dataset licences, hardware requirements and external integrations.
+
+Do not immediately generate thousands of lines of code before completing these architecture tasks.
+
+Present the architecture and folder structure for review, then proceed with implementation in manageable phases.
+38. FINAL PRODUCT EXPECTATION
+The final product must be:
+- Fully modular.
+- Professionally designed.
+- Secure.
+- Scalable.
+- Multimodal.
+- AI-powered.
+- Explainable.
+- Evidence-oriented.
+- Provenance-aware.
+- Internationalization-ready.
+- Enterprise-deployable.
+- Research-capable.
+- Accessible.
+- Thoroughly documented.
+- Tested.
+- Maintainable.
+The platform must integrate all forensic modules with JARVIS, investigation management, threat intelligence, evidence management, AI governance and enterprise security.
+
+The ultimate experience should allow an investigator to interact with the platform through a conventional dashboard or natural voice commands.
+
+Example:
+
+"JARVIS, investigate this suspicious video, check its audio, verify its provenance, compare its fingerprints with previous investigations, identify suspicious indicators, prepare an explainable forensic summary and save the results to a new investigation."
+
+JARVIS should coordinate the authorized specialist tools, collect their actual results, show uncertainty, preserve evidence and prepare an auditable report.
+
+The platform should never invent forensic evidence or present uncertain AI predictions as established facts.
+FINAL INSTRUCTION
+Think like an international software architecture and engineering organization.
+
+Build this as a real, integrated digital forensics and cybersecurity intelligence product.
+
+Do not omit any major requirement specified above.
+
+Do not sacrifice security, correctness, reproducibility or maintainability for development speed or visual appearance.
+
+Prioritize working software over superficial demonstrations.
+
+Prioritize evidence and explainability over unsupported AI claims.
+
+Prioritize modularity and scalability over monolithic implementation.
+
+Prioritize human oversight over uncontrolled automation.
+
+Start by analysing this complete specification and delivering the architecture, detailed folder structure, database design, integration plan and implementation roadmap.
+
+Then develop the system phase by phase, testing and documenting every component.
+
+Your responsibility is to build the strongest technically defensible implementation of this product that the available infrastructure, datasets, models and resources can support.

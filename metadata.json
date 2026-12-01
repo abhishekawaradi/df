@@ -1,0 +1,6 @@
+{
+  "name": "AegisVerify — Multimodal Digital Media Forensics & Scam Intelligence Platform",
+  "description": "Multimodal Digital Media Forensics and Scam Intelligence Platform using Explainable AI, C2PA Content Provenance, Digital Evidence Custody, and JARVIS AI Assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
